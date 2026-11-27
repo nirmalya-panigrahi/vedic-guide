@@ -6,8 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/
-vedic-guide/',
+    base: '/vedic-guide/',
     plugins: [
       react(),
       tailwindcss(),
