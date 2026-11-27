@@ -6,7 +6,9 @@ interface ArchivalPlateProps {
   imageSrc?: string;
   alt: string;
   figureNumber: string;
+  captionTitle?: string;
   caption: string;
+  citation?: string;
   conceptId?: string;
   accentHex?: string;
   surface?: 'sky' | 'dusk' | 'ink';
@@ -22,7 +24,9 @@ export const ArchivalPlate: React.FC<ArchivalPlateProps> = ({
   imageSrc,
   alt,
   figureNumber,
+  captionTitle,
   caption,
+  citation,
   conceptId = 'rta',
   accentHex = '#1F3A5F',
   surface = 'sky',
@@ -45,6 +49,12 @@ export const ArchivalPlate: React.FC<ArchivalPlateProps> = ({
 
   const captionColor =
     surface === 'sky' ? 'text-[#161A3D]/75' : 'text-[#EDEBF3]/75';
+  const captionBodyColor =
+    surface === 'sky' ? 'text-[#161A3D]/85' : 'text-[#EDEBF3]/85';
+  const captionMetaColor =
+    surface === 'sky' ? 'text-[#161A3D]' : 'text-[#EDEBF3]';
+  const captionRule =
+    surface === 'sky' ? 'border-[#161A3D]/15' : 'border-[#EDEBF3]/15';
 
   return (
     <figure className="w-full">
@@ -127,8 +137,19 @@ export const ArchivalPlate: React.FC<ArchivalPlateProps> = ({
           </div>
         )}
       </div>
-      <figcaption className={`mt-2.5 text-[13px] font-serif-latin italic leading-snug ${captionColor}`}>
-        {figureNumber} — {caption}
+      <figcaption className={`mt-2.5 pt-2.5 border-t ${captionRule} space-y-1`}>
+        <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5 text-[11px] font-sans-ui tabular-nums-ui">
+          <span className={`font-bold tracking-wide uppercase ${captionMetaColor}`}>
+            {figureNumber}
+            {captionTitle ? ` · ${captionTitle}` : ''}
+          </span>
+          {citation && (
+            <span className={captionColor}>{citation}</span>
+          )}
+        </div>
+        <p className={`text-[13px] font-serif-latin leading-relaxed ${captionBodyColor}`}>
+          {caption}
+        </p>
       </figcaption>
     </figure>
   );

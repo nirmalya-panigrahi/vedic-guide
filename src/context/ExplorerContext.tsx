@@ -129,12 +129,14 @@ export function ExplorerProvider({ children }: { children: React.ReactNode }) {
   const navigate = useCallback(
     (to: string) => {
       const cleanTo = stripBasePath(to);
-      if (cleanTo === pathname) {
+      const [cleanPath] = cleanTo.split('?');
+      const targetPath = cleanPath || '/';
+      if (cleanTo === pathname && !cleanTo.includes('?')) {
         window.scrollTo?.({ top: 0, behavior: reducedMotion ? 'auto' : 'smooth' });
         return;
       }
       window.history.pushState({}, '', withBasePath(cleanTo));
-      setPathname(cleanTo);
+      setPathname(targetPath);
       window.scrollTo?.({ top: 0, behavior: 'auto' });
     },
     [pathname, reducedMotion],

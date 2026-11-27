@@ -7,7 +7,7 @@
 ![Vitest](https://img.shields.io/badge/Vitest-Tested-2E7D78?style=flat-square&logo=vitest&logoColor=EDEBF3)
 ![GitHub Pages](https://img.shields.io/badge/Deploy-GitHub_Pages-A8323E?style=flat-square&logo=github&logoColor=EDEBF3)
 
-An editorial, source-grounded web application tracing ten foundational Vedic concepts (**ṛta, satya, tapas, vāk, prāṇa, ātman, brahman, māyā, karman, manas**) from the earliest Rigvedic hymns through the Brahmanas and Aranyakas into the Upanishads.
+An editorial, source-grounded web application tracing ten foundational Vedic concepts (**ṛta, satya, tapas, vāk, prāṇa, ātman, brahman, māyā, karman, manas**) and fifteen companion terms (**yajña, agni, soma, mantra, puruṣa, prajāpati, kāma, dharma, ahiṃsā, śraddhā, mokṣa, saṃsāra, vidyā, yoga, oṃ**) from the earliest Rigvedic hymns through the Brahmanas and Aranyakas into the Upanishads.
 
 ---
 
@@ -25,16 +25,16 @@ Scrolling down any concept dossier enacts the historical movement from outer rit
 
 ```mermaid
 flowchart TD
-  JSON["vedic_terms_v2.json"] --> Zod["Zod Schema Validation (vedicSchema.ts)"]
-  Zod --> Data["Data & Helpers (vedicData.ts)"]
+  JSON["vedic_terms_v2.json + companionTerms.ts"] --> Zod["Zod Schema Validation (vedicSchema.ts)"]
+  Zod --> Data["Data & Extended Glossary (vedicData.ts)"]
   Data --> Ctx["ExplorerContext (Routing, Skeptic Mode, Session Progress)"]
   Ctx --> Chrome["SiteChrome (TopBar, MobileBottomBar, SearchModal)"]
   Ctx --> Pages["App Pages"]
   Pages --> Home["HomePage (10-Word Hero + Reading Paths + Inward Turn)"]
   Pages --> Timeline["TimelinePage (Feathered Uncertainty Chart + 6 Layers)"]
-  Pages --> Graph["ConceptsExplorerPage (SVG Relationship Graph + Word Strips)"]
+  Pages --> Graph["ConceptsExplorerPage (SVG Map with 10 Core + 15 Companion Words)"]
   Pages --> Detail["ConceptDetailPage (11-Section Dossier + ArchivalPlate)"]
-  Pages --> Ref["Paths, Pronunciation, Glossary & Method"]
+  Pages --> Ref["Glossary, Paths, Pronunciation & Method"]
   Detail --> Hooks["Custom Hooks (useScrollProgress, useAudioAvailability, useReducedMotion)"]
 ```
 
@@ -42,7 +42,7 @@ flowchart TD
 
 ## Project Structure
 
-- `src/data/` — Zod schema (`vedicSchema.ts`), validated dataset (`vedic_terms_v2.json`), diacritic search normalization, verdict classification, and contrast utilities (`vedicData.ts`).
+- `src/data/` — Zod schema (`vedicSchema.ts`), core dataset (`vedic_terms_v2.json`), 15 companion map/glossary terms across 5 themes (`companionTerms.ts`), diacritic search normalization, verdict classification, and contrast utilities (`vedicData.ts`).
 - `src/hooks/` — Single-responsibility React hooks (`useReducedMotion`, `useScrollProgress`, `useAudioAvailability`).
 - `src/components/graphics/` — Procedural geometric SVG motifs (`ConceptMotif`), `EtymologyTree`, and image-slot `ArchivalPlate` with automatic SVG fallback.
 - `src/components/concept/` — Palm-leaf `VerseStrip`, accessible `ThenNowSlider`, `MythFactSection`, and PNG `ShareCardModal`.

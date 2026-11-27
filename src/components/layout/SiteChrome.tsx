@@ -17,7 +17,6 @@ export const TopBar: React.FC = () => {
   const navItems = [
     { label: uiCopy.nav.timeline, href: '/timeline' },
     { label: uiCopy.nav.concepts, href: '/concepts' },
-    { label: uiCopy.nav.paths, href: '/paths' },
     { label: uiCopy.nav.glossary, href: '/glossary' },
   ];
 

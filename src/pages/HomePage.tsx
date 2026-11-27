@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { ChevronLeft, ChevronRight, ArrowUpRight } from 'lucide-react';
 import { vedicData, conceptsById, getReadableAccentOnSky } from '../data/vedicData';
+import { archivalPlateCaptions } from '../data/companionTerms';
 import { useExplorer } from '../context/ExplorerContext';
 import { uiCopy } from '../i18n/uiCopy';
 import { ConceptMotif } from '../components/graphics/ConceptMotif';
@@ -159,9 +160,14 @@ export const HomePage: React.FC = () => {
             <div className="lg:col-span-4">
               <ArchivalPlate
                 imageSrc={`${import.meta.env.BASE_URL}images/concepts/${active.id}.png`}
-                alt={`Geometric motif diagram for ${active.term_iast}`}
+                alt={`Illustrated archival plate for ${active.term_iast}`}
                 figureNumber={`Fig. ${String(heroIndex + 1).padStart(2, '0')}`}
-                caption={active.ui.motif}
+                captionTitle={archivalPlateCaptions[active.id]?.title ?? active.term_iast}
+                caption={
+                  archivalPlateCaptions[active.id]?.summary ??
+                  active.pronunciation_and_tldr.tldr
+                }
+                citation={active.earliest_vedic_context.citation}
                 conceptId={active.id}
                 accentHex={active.ui.accent_hex}
                 surface="sky"

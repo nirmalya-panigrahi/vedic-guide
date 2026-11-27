@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Search, X } from 'lucide-react';
-import { vedicData, normalizeForSearch } from '../../data/vedicData';
+import { vedicData, extendedGlossary, normalizeForSearch } from '../../data/vedicData';
 import { useExplorer } from '../../context/ExplorerContext';
 import { uiCopy } from '../../i18n/uiCopy';
 
@@ -33,7 +33,7 @@ export const SearchModal: React.FC = () => {
       return hay.includes(q) || c.term_devanagari.includes(query.trim());
     });
 
-    const matchedGlossary = vedicData.glossary.filter((g) => {
+    const matchedGlossary = extendedGlossary.filter((g) => {
       const hay = normalizeForSearch(`${g.term} ${g.plain_definition} ${g.watch_out ?? ''}`);
       return hay.includes(q);
     });

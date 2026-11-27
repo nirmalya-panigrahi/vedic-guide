@@ -1,8 +1,14 @@
 import rawJson from './vedic_terms_v2.json';
-import { VedicDatasetSchema, type VedicConcept, type VedicDataset } from './vedicSchema';
+import { VedicDatasetSchema, type VedicConcept, type VedicDataset, type GlossaryEntry } from './vedicSchema';
+import { companionGlossary } from './companionTerms';
 
 // Validate once at module load / build time; throws immediately if schema drifts.
 export const vedicData: VedicDataset = VedicDatasetSchema.parse(rawJson);
+
+export const extendedGlossary: GlossaryEntry[] = [
+  ...vedicData.glossary,
+  ...companionGlossary,
+];
 
 export const conceptsById: Record<string, VedicConcept> = Object.fromEntries(
   vedicData.concepts.map((c) => [c.id, c]),

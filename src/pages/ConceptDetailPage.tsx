@@ -8,6 +8,7 @@ import {
   estimateReadingMinutes,
   getReadableAccentOnSky,
 } from '../data/vedicData';
+import { archivalPlateCaptions } from '../data/companionTerms';
 import { useExplorer } from '../context/ExplorerContext';
 import { uiCopy } from '../i18n/uiCopy';
 import { ConceptMotif } from '../components/graphics/ConceptMotif';
@@ -208,23 +209,23 @@ export const ConceptDetailPage: React.FC<ConceptDetailPageProps> = ({ conceptId 
                 </blockquote>
               </div>
 
-              {/* Graphic Visual / Archival Image Placeholder Plate */}
+              {/* Graphic Visual / Archival Image Plate */}
               <div className="lg:col-span-4 space-y-3">
                 <ArchivalPlate
                   imageSrc={`${import.meta.env.BASE_URL}images/concepts/${concept.id}.png`}
-                  alt={`Visual diagram for ${concept.term_iast}`}
+                  alt={`Illustrated archival plate for ${concept.term_iast}`}
                   figureNumber={`Plate ${String(currentIdx + 1).padStart(2, '0')}`}
-                  caption={concept.ui.motif}
+                  captionTitle={archivalPlateCaptions[concept.id]?.title ?? concept.term_iast}
+                  caption={
+                    archivalPlateCaptions[concept.id]?.summary ??
+                    concept.pronunciation_and_tldr.tldr
+                  }
+                  citation={concept.earliest_vedic_context.citation}
                   conceptId={concept.id}
                   accentHex={concept.ui.accent_hex}
                   surface="sky"
                   aspectClass="aspect-[4/3]"
                 />
-                {concept.id === 'maya' && (
-                  <p className="text-xs font-sans-ui text-[#B03A7A] font-bold">
-                    Tap the Maya geometric diagram above to align the overlapping forms.
-                  </p>
-                )}
               </div>
             </div>
           </div>

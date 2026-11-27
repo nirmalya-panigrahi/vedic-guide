@@ -17,8 +17,9 @@ describe('Authentic Vedic Concepts Explorer — Integration Flows', () => {
     const user = userEvent.setup();
     render(<App />);
 
-    // Home opens on māyā (माया)
+    // Home opens on māyā (माया) with refined plate caption
     expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('माया');
+    expect(screen.getByText(/Craftsmanship and form-making skill/i)).toBeInTheDocument();
     expect(screen.getByText(/Start here/i)).toBeInTheDocument();
 
     // Step next to karman
@@ -83,7 +84,12 @@ describe('Authentic Vedic Concepts Explorer — Integration Flows', () => {
     await user.click(within(primaryNav).getByRole('link', { name: 'Concepts' }));
     expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Concept explorer');
 
-    await user.click(screen.getByRole('button', { name: 'Ethics' }));
+    const categoryGroup = screen.getByRole('group', { name: 'Filter concepts by category' });
+    // Merged bar exposes unified Ethics filter + companion themes such as Ritual
+    expect(screen.getAllByRole('button', { name: 'Ethics' })).toHaveLength(1);
+    expect(within(categoryGroup).getByRole('button', { name: 'Ritual' })).toBeInTheDocument();
+
+    await user.click(within(categoryGroup).getByRole('button', { name: 'Ethics' }));
     await user.click(screen.getByRole('button', { name: 'Catalogue list' }));
 
     const rtaButton = screen.getByRole('button', { name: /ऋत/i });
@@ -102,6 +108,20 @@ describe('Authentic Vedic Concepts Explorer — Integration Flows', () => {
     render(<App />);
     // Gracefully falls back to first concept (ṛta) rather than throwing
     expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('ṛta');
+  });
+
+  it('Blue Pill: Top nav omits Paths link while Concept Explorer links companion words to Glossary', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+
+    const primaryNav = screen.getByRole('navigation', { name: 'Primary navigation' });
+    expect(within(primaryNav).queryByRole('link', { name: 'Paths' })).not.toBeInTheDocument();
+
+    await user.click(within(primaryNav).getByRole('link', { name: 'Concepts' }));
+    await user.click(screen.getByRole('button', { name: 'agni' }));
+
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Glossary');
+    expect(screen.getByText('Agni')).toBeInTheDocument();
   });
 
   it('Blue Pill: Glossary separates loaded English words and filters cleanly', async () => {

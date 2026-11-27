@@ -108,3 +108,26 @@ describe('GitHub Pages base path helpers', () => {
     expect(withBasePath('timeline', '/vedic-guide/')).toBe('/vedic-guide/timeline');
   });
 });
+
+import { companionNodes, archivalPlateCaptions } from '../../data/companionTerms';
+import { extendedGlossary } from '../vedicData';
+
+describe('companionTerms, archivalPlateCaptions & extendedGlossary', () => {
+  it('Blue Pill: defines all 15 companion relationship-map words in the glossary', () => {
+    expect(companionNodes).toHaveLength(15);
+    const glossaryTerms = new Set(extendedGlossary.map((g) => g.term));
+    for (const node of companionNodes) {
+      expect(glossaryTerms.has(node.glossary_term)).toBe(true);
+      expect(node.connected_to.length).toBeGreaterThan(0);
+    }
+  });
+
+  it('Blue Pill: provides refined museum plate captions for all 10 concepts', () => {
+    for (const concept of vedicData.concepts) {
+      const cap = archivalPlateCaptions[concept.id];
+      expect(cap).toBeDefined();
+      expect(cap.title.length).toBeGreaterThan(4);
+      expect(cap.summary.length).toBeGreaterThan(15);
+    }
+  });
+});
