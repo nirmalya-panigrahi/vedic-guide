@@ -1,0 +1,6 @@
+{
+  "name": "Authentic Vedic Concepts Explorer",
+  "description": "Ten foundational Vedic concepts traced from early Rigvedic hymns through the Upanishads, with etymology, stories, a step-by-step bridge across the historical gap, skeptic-tested explanations, and myth-busting notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

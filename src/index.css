@@ -1,0 +1,140 @@
+@import "tailwindcss";
+
+:root {
+  --midnight-ink: #161A3D;
+  --chalk-lilac: #EDEBF3;
+  --dawn-horizon: #F0A9A0;
+  --dusk: #3A3F7A;
+  --verdigris: #2E7D78;
+  --verdigris-light: #62C3BC;
+  --madder: #A8323E;
+  --madder-light: #F08A95;
+  --amber-verdict: #9E6A08;
+  --amber-verdict-light: #E7B44A;
+  --saffron-thread: #D99A00;
+  --ink-lifted: #1E2350;
+
+  --font-serif: "Literata", Georgia, Cambria, serif;
+  --font-devanagari: "Tiro Devanagari Sanskrit", "Noto Serif Devanagari", serif;
+  --font-sans: "Atkinson Hyperlegible", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--chalk-lilac);
+    color: var(--midnight-ink);
+    font-family: var(--font-serif);
+    font-size: 18px;
+    line-height: 1.65;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--chalk-lilac);
+    color: var(--midnight-ink);
+    overflow-x: clip;
+  }
+
+  /* Accessible visible focus on all interactive controls */
+  *:focus-visible {
+    outline: 2px solid var(--saffron-thread);
+    outline-offset: 2px;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+.font-serif-latin {
+  font-family: var(--font-serif);
+}
+
+.font-devanagari {
+  font-family: var(--font-devanagari);
+  line-height: 1.75;
+  letter-spacing: 0 !important;
+  font-feature-settings: "kern" 1, "liga" 1;
+}
+
+.font-sans-ui {
+  font-family: var(--font-sans);
+}
+
+.tabular-nums-ui {
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Measure ~68ch for editorial prose */
+.reading-measure {
+  max-width: 68ch;
+}
+
+/* Optical compensation for light text on dark Dusk/Ink surfaces */
+.surface-dusk {
+  background-color: var(--dusk);
+  color: var(--chalk-lilac);
+  letter-spacing: 0.005em;
+}
+
+.surface-ink {
+  background-color: var(--midnight-ink);
+  color: var(--chalk-lilac);
+  letter-spacing: 0.005em;
+}
+
+.surface-sky {
+  background-color: var(--chalk-lilac);
+  color: var(--midnight-ink);
+}
+
+/* Home hero sunrise resolve animation (the single automatic animation on home) */
+@keyframes glyph-sunrise {
+  0% {
+    filter: blur(10px);
+    opacity: 0.35;
+    transform: translateY(4px);
+  }
+  100% {
+    filter: blur(0px);
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-glyph-sunrise {
+  animation: glyph-sunrise 900ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-glyph-sunrise {
+    animation: none;
+    filter: none;
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Print friendliness (especially for Pronunciation & Method pages) */
+@media print {
+  header,
+  nav[aria-label="Mobile navigation"],
+  footer,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}

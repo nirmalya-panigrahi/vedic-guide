@@ -1,0 +1,1908 @@
+{
+  "meta": {
+    "version": "2.0.0",
+    "title": "Authentic Vedic Concepts Explorer",
+    "description": "Ten foundational Vedic concepts traced from early Rigvedic hymns through the Upanishads, with etymology, stories, a step-by-step bridge across the historical gap, skeptic-tested explanations, and myth-busting notes.",
+    "audience": [
+      "Curious non-specialists",
+      "Yoga teachers",
+      "History and religion students",
+      "Secular podcast listeners"
+    ],
+    "editorial_principles": [
+      "Describe before interpreting: say what the text says, then what later traditions say about it.",
+      "Give dates as ranges and flag uncertainty. Never present a reconstruction as a fact.",
+      "Separate the Vedic period from later yoga, Tantra, Vedanta and wellness usage.",
+      "Parallels with other traditions show similar questions, not borrowing.",
+      "Say 'we do not know' when we do not know."
+    ],
+    "dating_caveat": "All dates are scholarly estimates and the texts were composed and transmitted orally before they were written down. Ranges here follow mainstream philological consensus (e.g. Witzel, Olivelle); individual texts, especially the later Upanishads, are heavily debated.",
+    "verification_note": "Verse numbers and Devanagari should be checked against a critical edition before publication. Upanishad numbering varies between recensions (Taittiriya and Brihadaranyaka in particular).",
+    "schema_subtopics": [
+      "1. pronunciation_and_tldr",
+      "2. etymology",
+      "3. earliest_vedic_context",
+      "4. bridge_to_upanishads",
+      "5. upanishadic_evolution",
+      "6. story_or_dialogue",
+      "7. myths_and_fact_checks",
+      "8. skeptics_corner",
+      "9. plain_language",
+      "10. modern_usage_check",
+      "11. global_comparative_notes",
+      "12. scholarly_debates_and_further_reading"
+    ],
+    "skeptic_audit": {
+      "personas": [
+        {
+          "id": "yoga_teacher",
+          "label": "American yoga teacher",
+          "stance": "Uses these words daily, but wants to know which claims are Vedic and which are studio folklore."
+        },
+        {
+          "id": "history_student",
+          "label": "European history student",
+          "stance": "Wants dates, layers of texts, and a clear account of what is evidence and what is tradition."
+        },
+        {
+          "id": "secular_listener",
+          "label": "Secular podcast listener",
+          "stance": "Allergic to 'cosmic energy' language; wants plain-English claims they can check."
+        }
+      ],
+      "question": "Which Sanskrit terms here still sound vague or mystical, and where does the historical jump from Rigveda to Upanishads feel too fast?",
+      "summary": "Version 1 was strong on etymology and stories but still leaned on abstract English (cosmic, energy, consciousness, illusion) and moved from 1500 BCE hymns to 600 BCE dialogues without showing the intermediate steps. Version 2 adds a six-layer timeline, a four-step bridge per term, a skeptic's question per term, a 'say it plainly' rewrite, and a modern-usage reality check.",
+      "term_ratings": [
+        {
+          "id": "brahman",
+          "vagueness": "high",
+          "why": "'Infinite ground of reality' without a path from 'sacred poem'.",
+          "fix_applied": "Four-step bridge (formulation, sacrifice, skambha, Upanishadic identification); disambiguated brahman/Brahmā/Brāhmaṇa; God-versus-impersonal fact-check."
+        },
+        {
+          "id": "atman",
+          "vagueness": "high",
+          "why": "'Self', 'soul' and 'consciousness' used interchangeably.",
+          "fix_applied": "Explicit 'not soul, not ego' framing; Self-as-pronoun note; Buddhist contrast."
+        },
+        {
+          "id": "maya",
+          "vagueness": "high",
+          "why": "'Illusion' arrives with no date or author.",
+          "fix_applied": "Shows the Rigvedic dual sense (craft and trick), then Upanishads, then Shankara with a century range."
+        },
+        {
+          "id": "prana",
+          "vagueness": "medium-high",
+          "why": "Reads like 'subtle energy' marketing.",
+          "fix_applied": "Reframed as observable breath; 'life force' presented as an argument; chakra and qi caveats."
+        },
+        {
+          "id": "vak",
+          "vagueness": "medium",
+          "why": "'Sacred sound' sounds like wellness language.",
+          "fix_applied": "Three registers (goddess, power of naming, bodily faculty); oral-transmission fact; vibration myth-check."
+        },
+        {
+          "id": "tapas",
+          "vagueness": "medium",
+          "why": "Heat/austerity ambiguity; physics-misreading.",
+          "fix_applied": "Shows ascetic overtones exist early; keeps the nuclear-fusion myth check; removes 'purely mental' overclaim."
+        },
+        {
+          "id": "rta",
+          "vagueness": "medium",
+          "why": "'Cosmic order' sounds grand and unspecific.",
+          "fix_applied": "Explicit fusion of physical and moral regularity; Avestan relative; Ma'at overreach fact-check."
+        },
+        {
+          "id": "manas",
+          "vagueness": "medium",
+          "why": "'Mind' versus 'consciousness' blurred.",
+          "fix_applied": "Separates the psychological claim from the philosophical one; chariot position explained."
+        },
+        {
+          "id": "karman",
+          "vagueness": "medium (high in popular use)",
+          "why": "Popular 'karma' is not what the early texts say.",
+          "fix_applied": "Stages from ritual deed to rebirth-linked conduct; flags the debated origin."
+        },
+        {
+          "id": "satya",
+          "vagueness": "low",
+          "why": "Mostly clear; 'truth' versus 'reality' ambiguity.",
+          "fix_applied": "Both senses surfaced; motto's Upanishadic date clarified."
+        }
+      ],
+      "jump_findings": [
+        {
+          "finding": "Nothing is shown between 1500 BCE hymns and 600 BCE dialogues.",
+          "fix_applied": "Added six-layer timeline and a bridge_to_upanishads block for every concept."
+        },
+        {
+          "finding": "Is Upanishadic thought a natural development or partly imported?",
+          "fix_applied": "Both positions presented as debated, with named scholars and no verdict."
+        },
+        {
+          "finding": "Dates feel too precise for oral texts.",
+          "fix_applied": "Everything given as ranges with certainty labels; dating caveat in meta."
+        },
+        {
+          "finding": "'The Upanishads' reads as one era.",
+          "fix_applied": "Early prose Upanishads separated from later verse ones; Mundaka and Mandukya flagged as later."
+        },
+        {
+          "finding": "How do we know what the Rigveda said if it was oral?",
+          "fix_applied": "Oral-transmission note added; manuscripts are medieval."
+        },
+        {
+          "finding": "Translations carry hidden philosophy (Self, consciousness, energy).",
+          "fix_applied": "Added a glossary of loaded English words and translation notes on each verse."
+        }
+      ]
+    },
+    "changelog": [
+      "Corrected Rta cognates: removed 'rhythm', added Avestan aša as nearest relative.",
+      "Corrected Karman cognates: removed the false 'create'/'creare' link.",
+      "Prana: replaced Rigveda 10.90.13 (Purusha Sukta) with Rigveda 10.168.4; kept Atharvaveda 11.4.1.",
+      "Brahman: replaced the original verse (unverified attestation) with the clearly attested Rigveda 1.164.35.",
+      "Atman: corrected the Indra and Virochana story timeline (32 + 32 + 32 + 5 years).",
+      "Maya: removed the unverified Rigveda 3.53 citation and added Rigveda 1.32.4.",
+      "Vak: softened 'over twenty' women seers to 'roughly two dozen' per traditional lists.",
+      "Tapas: nuanced 'not austerity' claim; physical practices are attested early.",
+      "Added timeline, the_big_jump, glossary, pronunciation guide, reading paths, skeptic audit, sources.",
+      "Added per concept: ui, bridge, skeptics_corner, plain_language, modern_usage_check, scholarly_debates, evidence_strength, quote_card, further_reading."
+    ],
+    "sources": [
+      {
+        "id": "jamison_brereton_2014",
+        "citation": "Jamison, Stephanie W. and Joel P. Brereton. The Rigveda: The Earliest Religious Poetry of India. Oxford University Press, 2014."
+      },
+      {
+        "id": "olivelle_1998",
+        "citation": "Olivelle, Patrick. The Early Upaniṣads: Annotated Text and Translation. Oxford University Press, 1998."
+      },
+      {
+        "id": "brereton_1999",
+        "citation": "Brereton, Joel P. 'Edifying Puzzlement: Ṛgveda 10.129 and the Uses of Enigma.' Journal of the American Oriental Society 119.2, 1999."
+      },
+      {
+        "id": "tull_1989",
+        "citation": "Tull, Herman W. The Vedic Origins of Karma. SUNY Press, 1989."
+      },
+      {
+        "id": "bronkhorst_2007",
+        "citation": "Bronkhorst, Johannes. Greater Magadha: Studies in the Culture of Early India. Brill, 2007."
+      },
+      {
+        "id": "kaelber_1989",
+        "citation": "Kaelber, Walter O. Tapta Mārga: Asceticism and Initiation in Vedic India. SUNY Press, 1989."
+      },
+      {
+        "id": "witzel_2003",
+        "citation": "Witzel, Michael. 'Vedas and Upaniṣads.' In The Blackwell Companion to Hinduism, ed. Gavin Flood. Blackwell, 2003."
+      },
+      {
+        "id": "gonda_1950",
+        "citation": "Gonda, Jan. Notes on Brahman. J.L. Beyers, 1950."
+      },
+      {
+        "id": "flood_1996",
+        "citation": "Flood, Gavin. An Introduction to Hinduism. Cambridge University Press, 1996."
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "id": "rigveda",
+      "name": "Rigveda Samhita",
+      "approx_dates": "c. 1500–1000 BCE",
+      "genre": "Hymns to gods, mostly for ritual use; a few speculative poems (10.129, 10.90, 10.121)",
+      "plain_description": "The oldest layer: about a thousand hymns, composed and memorised orally. Books 2–7 are usually seen as oldest; books 1, 8–10 later.",
+      "concepts_here": [
+        "rta",
+        "satya",
+        "tapas",
+        "vak",
+        "manas",
+        "atman",
+        "brahman",
+        "maya",
+        "karman",
+        "prana"
+      ],
+      "certainty": "moderate",
+      "what_changed": "Gods and ritual dominate; the first speculative questions appear."
+    },
+    {
+      "id": "atharva_yajur",
+      "name": "Atharvaveda & Yajurveda Samhitas",
+      "approx_dates": "c. 1200–900 BCE",
+      "genre": "Spells, healing charms, prose and verse ritual formulas",
+      "plain_description": "Everyday magic, medicine and the working formulas of the sacrifice. Includes the Prana hymn (AV 11.4) and the Skambha hymns (AV 10.7–8).",
+      "concepts_here": [
+        "prana",
+        "brahman",
+        "manas",
+        "tapas"
+      ],
+      "certainty": "moderate",
+      "what_changed": "Breath and 'the support of everything' become subjects of hymns."
+    },
+    {
+      "id": "brahmanas",
+      "name": "Brahmanas",
+      "approx_dates": "c. 900–700 BCE",
+      "genre": "Prose commentary on ritual",
+      "plain_description": "Priests explain why each ritual action matters, building a system of equivalences between altar, cosmos and body.",
+      "concepts_here": [
+        "tapas",
+        "satya",
+        "karman",
+        "atman",
+        "brahman",
+        "vak"
+      ],
+      "certainty": "moderate",
+      "what_changed": "The habit of mapping outer ritual onto the cosmos and the person: the seed of 'ātman is brahman'. Anxiety about 'dying again' appears."
+    },
+    {
+      "id": "aranyakas",
+      "name": "Aranyakas",
+      "approx_dates": "c. 800–600 BCE",
+      "genre": "'Forest texts': ritual meditation",
+      "plain_description": "Rituals that are performed mentally or symbolically, such as treating eating as an offering into breath.",
+      "concepts_here": [
+        "prana",
+        "atman",
+        "vak"
+      ],
+      "certainty": "low-moderate",
+      "what_changed": "The sacrifice moves inside the body and mind."
+    },
+    {
+      "id": "early_upanishads",
+      "name": "Early prose Upanishads",
+      "approx_dates": "c. 700–500 BCE",
+      "genre": "Dialogues and teachings (Brihadaranyaka, Chandogya, then Taittiriya, Aitareya, Kaushitaki)",
+      "plain_description": "Teachers, kings and students debate the Self and the ground of reality. Kings such as Janaka and Pravahana Jaivali appear as teachers.",
+      "concepts_here": [
+        "atman",
+        "brahman",
+        "karman",
+        "prana",
+        "satya",
+        "tapas",
+        "manas",
+        "vak"
+      ],
+      "certainty": "low-moderate",
+      "what_changed": "Brahman-ātman identity, karma tied to rebirth, 'neti neti'."
+    },
+    {
+      "id": "later_upanishads",
+      "name": "Middle and later Upanishads",
+      "approx_dates": "c. 400 BCE – early centuries CE",
+      "genre": "Mostly verse (Katha, Isha, Mundaka, Shvetashvatara, Prashna, Maitri, Mandukya)",
+      "plain_description": "Poetic, often theistic, increasingly systematic. These are not part of the earliest layer.",
+      "concepts_here": [
+        "manas",
+        "maya",
+        "satya",
+        "vak",
+        "prana"
+      ],
+      "certainty": "low",
+      "what_changed": "Personal-god language, yoga-like practices, the chariot image, the 'satyameva jayate' verse."
+    }
+  ],
+  "the_big_jump": {
+    "question": "Does the leap from Rigvedic hymns to Upanishadic philosophy happen too fast?",
+    "short_answer": "In calendar terms, no: roughly 500 to 900 years separate the earliest hymns from the Brihadaranyaka, about the distance from Dante to today. It feels fast because the middle layers (Atharvaveda, Brahmanas, Aranyakas) are rarely taught and read like ritual manuals.",
+    "five_bridges": [
+      {
+        "title": "The late Rigveda starts asking questions",
+        "detail": "Hymns such as 10.129 (Nasadiya), 10.90 (Purusha) and 10.121 ('Who is the god we should worship?') question origins and the identity of the creator. Philosophy is already stirring inside the hymns.",
+        "refs": [
+          "Rigveda 10.129",
+          "Rigveda 10.90",
+          "Rigveda 10.121"
+        ]
+      },
+      {
+        "title": "Ritual becomes a system of equivalences",
+        "detail": "The Brahmanas explain the sacrifice by linking altar, body and cosmos. Once a priest says 'this part of the altar is the year, this part is the person', the step to 'the Self is brahman' is shorter.",
+        "refs": [
+          "Shatapatha Brahmana"
+        ]
+      },
+      {
+        "title": "The sacrifice moves indoors",
+        "detail": "The Aranyakas and early Upanishads reinterpret ritual as something done with breath, speech and mind, such as treating eating as an offering into the breaths.",
+        "refs": [
+          "Chandogya 5.19–24"
+        ]
+      },
+      {
+        "title": "Worry about death and re-death",
+        "detail": "The Brahmanas fear dying again in the next world. The Upanishads answer with new doctrines of knowledge, conduct and rebirth, including a teaching voiced by a king.",
+        "refs": [
+          "Chandogya 5.3–10",
+          "Brihadaranyaka 6.2"
+        ]
+      },
+      {
+        "title": "A new social setting",
+        "detail": "Power shifts east, kings patronise philosophical debate, and the period overlaps with Buddhist and Jain movements. Scholars debate how much the Upanishads grew from within Vedic tradition and how much from wider eastern currents.",
+        "refs": [
+          "Brihadaranyaka 3–4 (Janaka's court)"
+        ]
+      }
+    ],
+    "what_we_dont_know": [
+      "Exact dates of any text; all are scholarly ranges.",
+      "How much oral development between texts is lost.",
+      "How much the eastern non-Vedic cultures shaped karma and rebirth.",
+      "Whether regional variation hides parallel developments."
+    ],
+    "reading_tip": "Read each concept's 'bridge' before its Upanishadic section; the order of the steps is the argument."
+  },
+  "reading_paths": [
+    {
+      "id": "yoga_teacher",
+      "label": "For yoga teachers",
+      "order": [
+        "prana",
+        "tapas",
+        "atman",
+        "maya",
+        "manas",
+        "vak",
+        "brahman"
+      ],
+      "why": "Starts with the words you use most and checks them against the Vedic record.",
+      "watch_out_for": "Yoga Sutra and Tantric ideas (yamas, chakras, nadis) are later than every text here."
+    },
+    {
+      "id": "history_student",
+      "label": "For history students",
+      "order": [
+        "rta",
+        "satya",
+        "brahman",
+        "karman",
+        "atman",
+        "maya"
+      ],
+      "why": "Follows the concepts with the strongest textual development and the most scholarly debate.",
+      "watch_out_for": "Dates are ranges; always check the 'certainty' labels and the debates section."
+    },
+    {
+      "id": "secular_listener",
+      "label": "For curious skeptics",
+      "order": [
+        "vak",
+        "rta",
+        "manas",
+        "karman",
+        "satya",
+        "prana"
+      ],
+      "why": "Begins with the most down-to-earth readings (speech, order, psychology) before the more abstract claims.",
+      "watch_out_for": "Each concept separates what the text says from what later traditions claim."
+    }
+  ],
+  "pronunciation_guide": {
+    "intro": "A simplified guide; Vedic recitation also uses pitch accent that is not covered here.",
+    "rules": [
+      {
+        "symbol": "ā ī ū",
+        "say_like": "Long vowels: 'ā' as in 'father', 'ī' as in 'machine', 'ū' as in 'rule'.",
+        "example": "ātman, prāṇa, māyā"
+      },
+      {
+        "symbol": "a",
+        "say_like": "Short 'a' as 'u' in 'but'.",
+        "example": "karman, tapas"
+      },
+      {
+        "symbol": "ṛ",
+        "say_like": "A vowel-like r, heard in India as 'ri'.",
+        "example": "ṛta, ṛṣi"
+      },
+      {
+        "symbol": "ś ṣ",
+        "say_like": "Both are 'sh' sounds; ś is softer (palatal), ṣ is made with the tongue curled back.",
+        "example": "viśva, ṛṣi"
+      },
+      {
+        "symbol": "c",
+        "say_like": "'ch' as in 'church'.",
+        "example": "vac, citta"
+      },
+      {
+        "symbol": "ṃ / ṁ",
+        "say_like": "A nasal hum that nasalises the vowel before it.",
+        "example": "saṃhitā"
+      },
+      {
+        "symbol": "ḥ",
+        "say_like": "A soft breath after the vowel.",
+        "example": "namaḥ"
+      },
+      {
+        "symbol": "ṭ ḍ ṇ",
+        "say_like": "Retroflex consonants: tongue tip curled back.",
+        "example": "ṣaṭ"
+      },
+      {
+        "symbol": "kh gh ph bh etc.",
+        "say_like": "Aspirates: the consonant plus a puff of air, not 'f' or 'sh'.",
+        "example": "bṛhat"
+      }
+    ],
+    "tip": "Say syllables evenly and avoid English-style stress; most beginners over-stress the second syllable."
+  },
+  "glossary": [
+    {
+      "term": "Veda / Śruti",
+      "plain_definition": "The oldest body of Sanskrit religious texts, traditionally called 'heard' (śruti) rather than authored.",
+      "watch_out": "'Vedas' can mean the four Samhitas only, or include the Brahmanas, Aranyakas and Upanishads."
+    },
+    {
+      "term": "Saṃhitā",
+      "plain_definition": "A 'collection': the oldest layer of each Veda, mostly hymns or formulas.",
+      "watch_out": "Rigveda Samhita is only one of four."
+    },
+    {
+      "term": "Sūkta",
+      "plain_definition": "A hymn in the Rigveda.",
+      "watch_out": null
+    },
+    {
+      "term": "Ṛṣi",
+      "plain_definition": "A seer or poet to whom a hymn is traditionally credited.",
+      "watch_out": "Authorship attributions are traditional, not always historical."
+    },
+    {
+      "term": "Mantra",
+      "plain_definition": "An exact, memorised verse or formula used in ritual; from √man 'to think'.",
+      "watch_out": "Modern 'mantra' (any repeated phrase) is a wider sense."
+    },
+    {
+      "term": "Yajña",
+      "plain_definition": "The Vedic sacrifice: a ritual offering, usually into fire.",
+      "watch_out": "Mostly offerings of food, butter and soma, not what the word 'sacrifice' suggests in English."
+    },
+    {
+      "term": "Brāhmaṇa",
+      "plain_definition": "A prose text that explains rituals; also, as a different word, a priest.",
+      "watch_out": "Not the same as 'brahman' or 'Brahmā'."
+    },
+    {
+      "term": "Upaniṣad",
+      "plain_definition": "A philosophical dialogue or teaching, often traced to 'sitting down near a teacher'.",
+      "watch_out": "Over a hundred texts bear the name; only about a dozen are early."
+    },
+    {
+      "term": "Deva / Asura",
+      "plain_definition": "Two groups of powerful beings in Vedic stories; in early texts 'asura' is not simply 'demon'.",
+      "watch_out": "Later, asura becomes demonic; earlier, even Varuna is called asura."
+    },
+    {
+      "term": "Dharma",
+      "plain_definition": "From 'to hold, support': foundation, duty, law.",
+      "watch_out": "Not the same as 'religion'."
+    },
+    {
+      "term": "'Cosmic'",
+      "plain_definition": "In these pages: 'relating to the whole world and sky', not mystical.",
+      "watch_out": "Often used in translation where the text says only 'world'."
+    },
+    {
+      "term": "'Energy'",
+      "plain_definition": "Not a Vedic term in the physics sense.",
+      "watch_out": "Used loosely in modern wellness writing; check the Sanskrit before accepting it."
+    },
+    {
+      "term": "'Consciousness'",
+      "plain_definition": "A translator's choice for several different Sanskrit words (cit, prajñā, vijñāna).",
+      "watch_out": "Which Sanskrit word it translates changes the meaning."
+    }
+  ],
+  "concepts": [
+    {
+      "id": "rta",
+      "term_iast": "ṛta",
+      "term_devanagari": "ऋत",
+      "category": [
+        "Cosmos",
+        "Ethics"
+      ],
+      "related_concepts": [
+        "satya",
+        "karman",
+        "brahman"
+      ],
+      "ui": {
+        "accent_hex": "#1F3A5F",
+        "motif": "Evenly spaced concentric orbit lines and parallel river strokes; spacing only 'breaks' in the myth/fact section.",
+        "surface": "dawn-to-ink"
+      },
+      "pronunciation_and_tldr": {
+        "phonetic_simple": "ri-tuh",
+        "tldr": "The self-regulating cosmic order and natural rhythm that keeps rivers flowing, seasons turning, and human promises honest.",
+        "common_mispronunciation": "Not 'rah-ta' or 'ratha' (chariot). The first vowel is a syllabic r, heard in India as 'ri'. Often written 'rita'.",
+        "audio_file": "audio/rta.mp3"
+      },
+      "etymology": {
+        "root_verb": "√ṛ (to move, go, fit together)",
+        "literal_sense": "That which is properly joined, fitted, or set in motion.",
+        "linguistic_cognates": "Traces to a Proto-Indo-European root (*h₂er-, 'to fit together') that also gave English 'art', 'harmony' and 'arithmetic'. The closest relative is Avestan 'aša/arta' (the Old Iranian word for cosmic order), inherited from the common Indo-Iranian stage. (Not 'rhythm': that comes from Greek 'rhein', to flow.)",
+        "note_on_certainty": "Medium confidence on the deep PIE reconstruction; high confidence that Sanskrit ṛta and Avestan aša are cousins."
+      },
+      "earliest_vedic_context": {
+        "citation": "Rigveda 1.1.8",
+        "text_layer": "Rigveda Samhita (Mandala 1)",
+        "date_range": "c. 1500–1000 BCE",
+        "devanagari": "राजन्तमध्वराणां गोपामृतस्य दीदिविम् । वर्धमानं स्वे दमे ॥",
+        "iast": "rājantam adhvarāṇāṃ gopām ṛtasya dīdivim | vardhamānaṃ sve dame ||",
+        "plain_english": "Shining ruler of sacred offerings, luminous guardian of cosmic order (Rta), growing strong in your own home.",
+        "explanation": "In the Rigveda, Rta precedes Dharma as the central word for universal law. Even the gods do not invent Rta; figures like Varuna and Agni act as its guardians.",
+        "translation_note": "Translators variously render ṛta as 'order', 'truth', 'law', 'right' or 'cosmic order'. No single English word covers both physical regularity and moral rightness, which Vedic poets did not separate."
+      },
+      "bridge_to_upanishads": {
+        "intro": "How the idea gets from the earliest hymns to the early Upanishads, step by step. Dates are approximate ranges.",
+        "steps": [
+          {
+            "stage": "Late Rigveda",
+            "text_layer": "Rigveda 10.190.1",
+            "approx_date": "c. 1200–1000 BCE",
+            "what_changed": "Rta is no longer just background order: a late hymn says Rta and Satya were born from tapas (heat), placing order inside a creation story.",
+            "anchor_text": "ṛtaṃ ca satyaṃ cābhīddhāt tapaso 'dhy ajāyata"
+          },
+          {
+            "stage": "Brahmanas",
+            "text_layer": "Shatapatha Brahmana (e.g. 1.1.1)",
+            "approx_date": "c. 900–700 BCE",
+            "what_changed": "Attention shifts from 'order' to the sacrifice that maintains it. Satya and anṛta (truth and untruth) become the working contrast: gods are on the side of truth, humans mix both.",
+            "anchor_text": null
+          },
+          {
+            "stage": "Early Upanishads",
+            "text_layer": "Brihadaranyaka 1.4.14",
+            "approx_date": "c. 700–500 BCE",
+            "what_changed": "Dharma (from √dhṛ, 'to hold') takes over much of Rta's moral work; here dharma is called the 'king of kings' and equated with truth.",
+            "anchor_text": null
+          },
+          {
+            "stage": "Taittiriya Upanishad",
+            "text_layer": "Taittiriya 1.1.1; 1.9.1",
+            "approx_date": "c. 6th–5th c. BCE (debated)",
+            "what_changed": "Rta survives as a paired vow with satya: 'I will speak ṛta, I will speak satya'. It is now personal conduct as well as cosmic order.",
+            "anchor_text": "ṛtaṃ vadiṣyāmi, satyaṃ vadiṣyāmi"
+          }
+        ]
+      },
+      "upanishadic_evolution": {
+        "primary_reference": "Taittiriya Upanishad 1.1.1 & 1.9.1",
+        "shift_summary": "As ritual hymns gave way to inner philosophy, Rta gradually merged into Satya (truth) and Dharma (ethical duty). In the Taittiriya Upanishad, Rta stands for right cosmic alignment paired with personal truthfulness.",
+        "approx_date": "Taittiriya: c. 6th–5th century BCE (debated)",
+        "key_passages": [
+          {
+            "ref": "Taittiriya 1.1.1",
+            "gloss": "The student pledges to speak ṛta and satya."
+          },
+          {
+            "ref": "Taittiriya 1.9.1",
+            "gloss": "Lists duties to practise together: ṛta, satya, tapas, self-restraint, study and teaching."
+          }
+        ]
+      },
+      "story_or_dialogue": {
+        "title": "Varuna and the Watchers of Cosmic Order",
+        "source": "Rigveda 7.86 & 5.85",
+        "narrative": "In hymns to Varuna, the sky-sovereign is the guardian of Rta: he is praised for spreading out the earth and for keeping the rivers pouring into the sea without ever filling it (5.85). In hymn 7.86 the poet Vasishtha, feeling cut off from Varuna, asks what great offence he committed. He then offers his own answer: not deliberate defiance, but wine, anger, dice, or sheer thoughtlessness (7.86.6). The hymn shows moral failure and cosmic order as one vocabulary: breaking a vow (vrata) to the guardian of Rta is a break in the fabric of things."
+      },
+      "myths_and_fact_checks": [
+        {
+          "claim": "Karma was always the main Vedic word for cosmic justice.",
+          "verdict": "False for the Early Period",
+          "explanation": "In the early Rigveda, Rta—not Karma—governed cosmic balance and moral accountability. Karma simply meant a ritual or physical action until later Upanishadic texts expanded it."
+        },
+        {
+          "claim": "Rta and Egyptian Ma'at prove that ancient cultures shared one 'universal law'.",
+          "verdict": "Overreach",
+          "explanation": "The similarity is in function (order that is also moral truth), not evidence of contact. The genuine historical relative of ṛta is Avestan aša, from the shared Indo-Iranian inheritance."
+        }
+      ],
+      "skeptics_corner": {
+        "question": "Is 'cosmic order' just a grand way of saying 'nature'?",
+        "answer": "Partly, and that is a fair starting point. Rta covers physical regularity (dawn returns, rivers flow) and moral regularity (promises kept) at once. Vedic poets did not split 'laws of nature' from 'moral law' the way we do. That fusion is what is worth noticing; nothing about it requires mysticism.",
+        "vagueness_before": "medium",
+        "status_after": "clarified"
+      },
+      "plain_language": {
+        "avoid_saying": "'Universal vibration' or 'cosmic energy'.",
+        "say_instead": "'The way things reliably fit together: sunrise, seasons, and keeping your word.'"
+      },
+      "modern_usage_check": {
+        "common_claim": "Rta is just the Hindu law of karma under another name.",
+        "reality_check": "Rta is about order and truth; karman (in the early texts) is about deeds. They are only linked later, when ritual and ethical vocabulary merge."
+      },
+      "global_comparative_notes": {
+        "parallel_concepts": "Closely parallels ancient Egyptian Ma'at (cosmic balance and truth) and early Greek Logos (the rational ordering principle of the cosmos).",
+        "caution": "These are comparisons of function or question, not evidence of contact or borrowing between traditions.",
+        "closest_historical_relative": "Avestan 'aša' (Old Iranian cosmic order): a shared Indo-Iranian inheritance rather than a parallel."
+      },
+      "scholarly_debates": [
+        "Whether ṛta originally meant 'truth' (what is correctly said) or 'order' (what is correctly structured). Both senses are attested.",
+        "How much of the concept is shared Indo-Iranian inheritance (Avestan aša) versus Vedic development."
+      ],
+      "evidence_strength": {
+        "text_reading": "high",
+        "historical_development": "medium",
+        "note": "Meaning in the hymns is well established; the exact route from Rta to Dharma is reconstructed from scattered passages."
+      },
+      "quote_card": "Even the gods do not invent Rta. They guard it.",
+      "further_reading": [
+        "jamison_brereton_2014",
+        "olivelle_1998",
+        "witzel_2003"
+      ]
+    },
+    {
+      "id": "satya",
+      "term_iast": "satya",
+      "term_devanagari": "सत्य",
+      "category": [
+        "Ethics",
+        "Metaphysics"
+      ],
+      "related_concepts": [
+        "rta",
+        "brahman",
+        "vak"
+      ],
+      "ui": {
+        "accent_hex": "#C58B00",
+        "motif": "A single plumb line or straight rule that stays perfectly vertical while surrounding lines bend.",
+        "surface": "dawn-to-ink"
+      },
+      "pronunciation_and_tldr": {
+        "phonetic_simple": "sut-yuh",
+        "tldr": "Truthfulness in speech and alignment with what actually exists.",
+        "common_mispronunciation": "The first 'a' is short ('sut'), not 'sat'. The ending is 'yuh', not 'ya' as in 'yacht'.",
+        "audio_file": "audio/satya.mp3"
+      },
+      "etymology": {
+        "root_verb": "√as (to be, to exist)",
+        "literal_sense": "Derived from 'sat' (being/real); literally 'that which belongs to reality'.",
+        "linguistic_cognates": "The root √as is directly related to English 'is' and Latin 'esse' (to be).",
+        "note_on_certainty": "High confidence: satya is built on sat-, the participle of √as ('to be')."
+      },
+      "earliest_vedic_context": {
+        "citation": "Rigveda 1.164.46",
+        "text_layer": "Rigveda Samhita (Mandala 1)",
+        "date_range": "c. 1500–1000 BCE",
+        "devanagari": "एकं सद् विप्रा बहुधा वदन्त्यग्निं यमं मातरिश्वानमाहुः ॥",
+        "iast": "ekaṃ sad viprā bahudhā vadanty agniṃ yamaṃ mātariśvānam āhuḥ ||",
+        "plain_english": "What exists (Sat) is one; inspired poets speak of it in many ways—calling it Agni, Yama, and Matarishvan.",
+        "explanation": "Early hymns treat Sat and Satya as correspondence between spoken word, ritual precision, and underlying reality.",
+        "translation_note": "'sad' in 1.164.46 is neuter: 'what is / the existent'. Whether 'ekaṃ sad' means strict monism or 'one reality, many priestly names' is debated. Satya also appears in the Rigveda in the plain sense 'true, real, trustworthy' (e.g. 10.85.1: the earth is upheld by satya)."
+      },
+      "bridge_to_upanishads": {
+        "intro": "How the idea gets from the earliest hymns to the early Upanishads, step by step. Dates are approximate ranges.",
+        "steps": [
+          {
+            "stage": "Late Rigveda",
+            "text_layer": "Rigveda 10.85.1; 10.190.1",
+            "approx_date": "c. 1200–1000 BCE",
+            "what_changed": "Satya is credited with holding up the earth, and is born together with Rta from tapas. It is already cosmic, not just 'honesty'.",
+            "anchor_text": "satyenottabhitā bhūmiḥ"
+          },
+          {
+            "stage": "Late Rigveda",
+            "text_layer": "Rigveda 10.129.1 (Nasadiya Sukta)",
+            "approx_date": "c. 1200–1000 BCE",
+            "what_changed": "The poet asks about the state before 'sat' (being) and 'asat' (non-being). Being itself becomes a question, not just a fact.",
+            "anchor_text": "nāsad āsīn no sad āsīt tadānīm"
+          },
+          {
+            "stage": "Brahmanas",
+            "text_layer": "Shatapatha Brahmana 1.1.1",
+            "approx_date": "c. 900–700 BCE",
+            "what_changed": "Ritual speech must be true; at the start of the sacrifice the sacrificer says he is going 'from untruth to truth'. Truth is a ritual-moral requirement.",
+            "anchor_text": null
+          },
+          {
+            "stage": "Early Upanishads",
+            "text_layer": "Chandogya 6.2.1; Brihadaranyaka 1.3.28; Taittiriya 2.1.1",
+            "approx_date": "c. 700–500 BCE",
+            "what_changed": "'Sat' becomes the answer to the origin question ('In the beginning this was Being alone, one without a second'), and the prayer 'lead me from non-being to being' appears.",
+            "anchor_text": "sad eva saumyedam agra āsīd ekam evādvitīyam"
+          }
+        ]
+      },
+      "upanishadic_evolution": {
+        "primary_reference": "Mundaka Upanishad 3.1.6",
+        "shift_summary": "In the Upanishads, Satya becomes both a personal ethical vow and a name for ultimate reality itself. Mundaka Upanishad 3.1.6 declares 'satyameva jayate nanrtam'—truth alone prevails, not falsehood.",
+        "approx_date": "Chandogya & Brihadaranyaka: c. 700–500 BCE; Mundaka (source of the motto): later, c. 300 BCE or after (debated)",
+        "key_passages": [
+          {
+            "ref": "Chandogya 6.2.1",
+            "gloss": "Being alone existed at the start, one without a second."
+          },
+          {
+            "ref": "Taittiriya 2.1.1",
+            "gloss": "Brahman is described as satya, knowledge, infinity."
+          },
+          {
+            "ref": "Mundaka 3.1.6",
+            "gloss": "Truth alone prevails, not falsehood."
+          }
+        ]
+      },
+      "story_or_dialogue": {
+        "title": "Satyakama Jabala's Unfiltered Honesty",
+        "source": "Chandogya Upanishad 4.4.1–5",
+        "narrative": "When the boy Satyakama approaches the teacher Haridrumata to study the Vedas, the teacher asks for his family lineage. Satyakama admits plainly that his mother Jabala worked in many households in her youth and does not know who his father was. Impressed that the boy refused to invent a respectable pedigree, the teacher accepts him immediately, declaring that only someone rooted in truth could speak so candidly."
+      },
+      "myths_and_fact_checks": [
+        {
+          "claim": "'Satyameva Jayate' (Truth Alone Triumphs) is a modern political slogan.",
+          "verdict": "False",
+          "explanation": "The phrase comes directly from Mundaka Upanishad 3.1.6, a verse Upanishad usually dated later than the oldest prose ones. It became a slogan in the Indian independence era and was adopted as India's national motto in 1950."
+        }
+      ],
+      "skeptics_corner": {
+        "question": "Translators switch between 'truth' and 'reality' for satya. Which is it?",
+        "answer": "Sanskrit does not force the choice. Satya covers 'what is the case' and 'what is said correctly'. 'Truth alone prevails' can therefore mean 'honest speech wins' or 'what is real outlasts what is false'. The site keeps both readings visible instead of picking one.",
+        "vagueness_before": "low",
+        "status_after": "clarified"
+      },
+      "plain_language": {
+        "avoid_saying": "'Ultimate Truth' with a capital T, without saying which sense.",
+        "say_instead": "'Honest speech' or 'what is real', and say which you mean."
+      },
+      "modern_usage_check": {
+        "common_claim": "Satya in yoga means never lying, even when it hurts.",
+        "reality_check": "The yoga list of five restraints (yamas, including satya) comes from the Yoga Sutras, composed many centuries after the Vedas. The Satyakama story shows a Vedic resonance (admitting an uncomfortable fact) but is not that later system."
+      },
+      "global_comparative_notes": {
+        "parallel_concepts": "Echoes early Greek philosophical debates (such as Parmenides) linking 'what is' (Being) with true speech.",
+        "caution": "These are comparisons of function or question, not evidence of contact or borrowing between traditions."
+      },
+      "scholarly_debates": [
+        "Is 'ekaṃ sad' in Rigveda 1.164.46 monism or poetic plurality of names?",
+        "Are ṛta and satya synonyms or distinct (order in the world vs truth in speech)?"
+      ],
+      "evidence_strength": {
+        "text_reading": "high",
+        "historical_development": "medium",
+        "note": "The sat-to-satya connection is firm; dating Mundaka relative to the earliest Upanishads is debated."
+      },
+      "quote_card": "Truth, in the early texts, was something you said and something that held the earth up.",
+      "further_reading": [
+        "jamison_brereton_2014",
+        "olivelle_1998",
+        "brereton_1999"
+      ]
+    },
+    {
+      "id": "tapas",
+      "term_iast": "tapas",
+      "term_devanagari": "तपस्",
+      "category": [
+        "Cosmos",
+        "Discipline"
+      ],
+      "related_concepts": [
+        "rta",
+        "prana",
+        "manas"
+      ],
+      "ui": {
+        "accent_hex": "#D9531E",
+        "motif": "A slow ember glow and heat-shimmer lines; warmth increases as the reader moves from Rigveda to Upanishads.",
+        "surface": "dawn-to-ink"
+      },
+      "pronunciation_and_tldr": {
+        "phonetic_simple": "tuh-pus",
+        "tldr": "Literally 'heat' or 'warmth'—ranging from primordial creative energy to focused human discipline.",
+        "common_mispronunciation": "Not the Spanish 'tapas' (small plates). Say 'tuh-pus', with a short first vowel.",
+        "audio_file": "audio/tapas.mp3"
+      },
+      "etymology": {
+        "root_verb": "√tap (to be hot, burn, shine, warm)",
+        "literal_sense": "Warmth, glow, or intense focused effort.",
+        "linguistic_cognates": "Related to Latin 'tepere' (to be warm) and English 'tepid'.",
+        "note_on_certainty": "High confidence: √tap 'to be hot' is secure and has Latin, Slavic and Germanic relatives."
+      },
+      "earliest_vedic_context": {
+        "citation": "Rigveda 10.129.3",
+        "text_layer": "Rigveda Samhita (Nasadiya Sukta)",
+        "date_range": "c. 1500–1000 BCE",
+        "devanagari": "तुच्छ्येनाभ्वपिहितं यदासीत्तपसस्तन्महिनाजायतैकम् ॥",
+        "iast": "tucchyenābhv apihitaṃ yad āsīt tapasas tan mahinā jāyataikam ||",
+        "plain_english": "Wrapped in void was that which existed; through the power of heat (Tapas), that One was born.",
+        "explanation": "In early hymns, Tapas refers to physical heat, solar warmth, and the generative incubation power that sparks creation.",
+        "translation_note": "Rigveda 10.129.3 is translated as 'heat', 'ardour', 'power of heat'. Rigveda 10.154 praises those who reached heaven by tapas, so ascetic overtones are present early, not only later."
+      },
+      "bridge_to_upanishads": {
+        "intro": "How the idea gets from the earliest hymns to the early Upanishads, step by step. Dates are approximate ranges.",
+        "steps": [
+          {
+            "stage": "Late Rigveda",
+            "text_layer": "Rigveda 10.129.3; 10.190.1; 10.154",
+            "approx_date": "c. 1200–1000 BCE",
+            "what_changed": "Tapas is the force that hatches the One, gives birth to Rta and Satya, and carries ascetics to heaven.",
+            "anchor_text": "tapasas tan mahinā jāyataikam"
+          },
+          {
+            "stage": "Atharvaveda",
+            "text_layer": "Atharvaveda 11.5 (Brahmacharin hymn)",
+            "approx_date": "c. 1200–900 BCE",
+            "what_changed": "The student (brahmacharin) is described as filling the worlds with tapas: effort begins to describe a way of life, not just a cosmic fire.",
+            "anchor_text": null
+          },
+          {
+            "stage": "Brahmanas",
+            "text_layer": "Shatapatha Brahmana (Prajapati passages)",
+            "approx_date": "c. 900–700 BCE",
+            "what_changed": "The creator Prajapati 'heats himself' (tapas) to produce beings, and the sacrificer's consecration (diksha) is a controlled period of fasting and 'heat'. Human practice mirrors creation.",
+            "anchor_text": null
+          },
+          {
+            "stage": "Early Upanishads",
+            "text_layer": "Brihadaranyaka 4.4.22; Taittiriya 2.6.1 & 3.1",
+            "approx_date": "c. 700–500 BCE",
+            "what_changed": "Tapas sits beside study, sacrifice, giving and fasting as ways to seek knowledge. In Taittiriya 3.1 'tapas' becomes the method itself: persistent inquiry.",
+            "anchor_text": "tapasā brahma vijijñāsasva"
+          }
+        ]
+      },
+      "upanishadic_evolution": {
+        "primary_reference": "Taittiriya Upanishad 2.6.1 & 3.2.1",
+        "shift_summary": "The Upanishads internalize Tapas from physical fire into concentrated mental inquiry. When the student Bhrigu repeatedly asks his father Varuna about ultimate reality, Varuna gives the same instruction each time: 'Seek to know it through Tapas—focused reflection itself is Tapas.'",
+        "approx_date": "Taittiriya: c. 6th–5th century BCE (debated)",
+        "key_passages": [
+          {
+            "ref": "Taittiriya 2.6.1",
+            "gloss": "The One desires to become many, performs tapas, then creates."
+          },
+          {
+            "ref": "Taittiriya 3.1–6",
+            "gloss": "Bhrigu is told repeatedly: seek Brahman through tapas."
+          }
+        ]
+      },
+      "story_or_dialogue": {
+        "title": "Bhrigu's Five-Stage Investigation",
+        "source": "Taittiriya Upanishad 3.1–6",
+        "narrative": "Instead of handing his son Bhrigu a ready-made answer about the source of all beings, Varuna tells him to observe what sustains life and apply Tapas (sustained inquiry). Bhrigu first concludes reality is physical food, then vital breath, then mind, then understanding, and finally joyful awareness—each step earned through his own disciplined questioning."
+      },
+      "myths_and_fact_checks": [
+        {
+          "claim": "Tapas in the Vedas means extreme self-torture or hating the body.",
+          "verdict": "Overstated / Mixed Evidence",
+          "explanation": "Early texts do describe real bodily practices: fasting, vigils, and the 'heat' of consecration rites (see Rigveda 10.154). So tapas is not purely mental. But the body-punishing asceticism people picture today is mostly tied to later renunciant movements, and the Bhagavad Gita (17.5–6) explicitly criticises it."
+        },
+        {
+          "claim": "'Tapas' in Rigveda 10.129 refers to nuclear fusion.",
+          "verdict": "False / Modern Retrofitting",
+          "explanation": "Tapas simply means heat or warmth in Sanskrit; reading nuclear physics into a 3,000-year-old creation poem imposes modern science onto poetic imagery."
+        }
+      ],
+      "skeptics_corner": {
+        "question": "Is 'creation by heat' a real idea, or just a poetic flourish?",
+        "answer": "It is poetry built on observation: eggs hatch from warmth, fire transforms, a fever of effort produces results. The Rigvedic poet pictures a world incubated rather than built. Reading modern physics into it is a mistake; so is dismissing the imagery as meaningless.",
+        "vagueness_before": "medium",
+        "status_after": "clarified"
+      },
+      "plain_language": {
+        "avoid_saying": "'Spiritual fire' or 'cosmic heat power'.",
+        "say_instead": "'Sustained effort, like incubation or a fever of concentration.'"
+      },
+      "modern_usage_check": {
+        "common_claim": "Tapas means 'burning off impurities', hence hot yoga.",
+        "reality_check": "Tapas appears as a discipline in the Yoga Sutras (a much later text). In the Vedic texts it is creation-heat, ritual self-discipline and, in the Upanishads, persistent inquiry. Detox is not part of the picture."
+      },
+      "global_comparative_notes": {
+        "parallel_concepts": "Resembles Heraclitus's idea of cosmic 'fire' as the transformative principle of the universe and Greek 'askesis' (athletic or philosophical training).",
+        "caution": "These are comparisons of function or question, not evidence of contact or borrowing between traditions."
+      },
+      "scholarly_debates": [
+        "How early the ascetic meaning of tapas appears (already in Rigveda 10.154 or mainly later).",
+        "Whether non-Vedic ascetic traditions (muni, vratya) shaped how tapas was understood."
+      ],
+      "evidence_strength": {
+        "text_reading": "high",
+        "historical_development": "medium",
+        "note": "Meanings are well attested; the weighting between 'cosmic heat' and 'ascetic effort' shifts across layers."
+      },
+      "quote_card": "Tapas began as heat that hatches a world and ended as the patience to ask a question again.",
+      "further_reading": [
+        "jamison_brereton_2014",
+        "kaelber_1989",
+        "olivelle_1998"
+      ]
+    },
+    {
+      "id": "vak",
+      "term_iast": "vāk",
+      "term_devanagari": "वाक्",
+      "category": [
+        "Language",
+        "Cosmos"
+      ],
+      "related_concepts": [
+        "brahman",
+        "satya",
+        "manas"
+      ],
+      "ui": {
+        "accent_hex": "#6A4C93",
+        "motif": "Concentric sound-wave ripples that become precise syllable bars in the Rigveda section, then fade to a single line (silence) at the Upanishad stage.",
+        "surface": "dawn-to-ink"
+      },
+      "pronunciation_and_tldr": {
+        "phonetic_simple": "vaak",
+        "tldr": "Speech, voice, and articulate sound—treated in the Vedas as a foundational creative force.",
+        "common_mispronunciation": "Hold the long vowel: 'vaak', roughly like 'walk' without the 'l'. Not 'vack'.",
+        "audio_file": "audio/vak.mp3"
+      },
+      "etymology": {
+        "root_verb": "√vac (to speak, utter, announce)",
+        "literal_sense": "Voice, word, or articulated speech.",
+        "linguistic_cognates": "Direct cognate with Latin 'vox' and English 'voice' and 'vocal'.",
+        "note_on_certainty": "High confidence: √vac is secure; Latin 'vox' and Greek 'epos' are relatives."
+      },
+      "earliest_vedic_context": {
+        "citation": "Rigveda 10.125.4",
+        "text_layer": "Rigveda Samhita (Devi Sukta / Vak Hymn)",
+        "date_range": "c. 1500–1000 BCE (Mandala 10 is among the latest layers)",
+        "devanagari": "मया सो अन्नमत्ति यो विपश्यति यः प्राणिति य ईं शृणोत्युक्तम् ।",
+        "iast": "mayā so annam atti yo vipaśyati yaḥ prāṇiti ya īṃ śṛṇoty uktam |",
+        "plain_english": "Through me alone anyone eats food, sees, breathes, and hears what is spoken.",
+        "explanation": "Rigveda 10.125 is spoken in the first person by Speech herself, traditionally credited to the poet-seer Vak Ambhrini. She claims to pervade all worlds and to empower every act of perception.",
+        "translation_note": "Vāc is grammatically feminine and personified. The 'Devi Sukta' label for Rigveda 10.125 should not be confused with the much later Devi Mahatmya."
+      },
+      "bridge_to_upanishads": {
+        "intro": "How the idea gets from the earliest hymns to the early Upanishads, step by step. Dates are approximate ranges.",
+        "steps": [
+          {
+            "stage": "Rigveda 1",
+            "text_layer": "Rigveda 1.164.45",
+            "approx_date": "c. 1300–1000 BCE",
+            "what_changed": "Speech is said to have four parts: three are hidden, and humans speak only the fourth. Speech is already bigger than what we say.",
+            "anchor_text": "catvāri vāk parimitā padāni"
+          },
+          {
+            "stage": "Rigveda 10",
+            "text_layer": "Rigveda 10.71",
+            "approx_date": "c. 1200–1000 BCE",
+            "what_changed": "Brihaspati is the 'first beginning of Speech', when names were given. Speech becomes the origin of knowledge and naming.",
+            "anchor_text": null
+          },
+          {
+            "stage": "Brahmanas",
+            "text_layer": "Shatapatha & Aitareya Brahmanas",
+            "approx_date": "c. 900–700 BCE",
+            "what_changed": "Prajapati is repeatedly paired with Vāc; correct recitation is the engine of the ritual. Oral precision is formalised in multi-layer recitation methods that preserved the hymns for millennia.",
+            "anchor_text": null
+          },
+          {
+            "stage": "Early Upanishads",
+            "text_layer": "Brihadaranyaka 1.3 & 1.5.3; Chandogya 1.1; Kena 1.4",
+            "approx_date": "c. 700–400 BCE",
+            "what_changed": "Speech is ranked among the body's faculties, below breath, and the Kena asks about what lies beyond speech. The cosmic power is demoted to a tool.",
+            "anchor_text": "yad vācānabhyuditaṃ yena vāg abhyudyate"
+          }
+        ]
+      },
+      "upanishadic_evolution": {
+        "primary_reference": "Brihadaranyaka Upanishad 1.3.2 & Mandukya Upanishad",
+        "shift_summary": "The Upanishads examine the limit of speech: while Vak structures human thought and ritual chanting, texts like the Kena Upanishad (1.4) point out that ultimate awareness is 'that which speech cannot express, yet by which speech itself is expressed.'",
+        "approx_date": "Brihadaranyaka: c. 700–500 BCE; Kena & Mandukya: later (Mandukya often placed in the early centuries CE)",
+        "key_passages": [
+          {
+            "ref": "Brihadaranyaka 1.3",
+            "gloss": "Speech is first in the gods' contest, but flawed; breath prevails."
+          },
+          {
+            "ref": "Kena 1.4",
+            "gloss": "What speech cannot express, but by which speech is expressed."
+          }
+        ]
+      },
+      "story_or_dialogue": {
+        "title": "Why Speech Alone Could Not Defeat Confusion",
+        "source": "Brihadaranyaka Upanishad 1.3.1–7",
+        "narrative": "In a mythic contest between clarity and confusion, the gods ask Vak (Speech) to chant for their collective good. Speech chants beautifully, but because she holds onto self-interest, confusion slips in and corrupts her song. Only when they turn to silent, unselfish vital breath (Prana) does the chant hold steady."
+      },
+      "myths_and_fact_checks": [
+        {
+          "claim": "Women were excluded from composing Vedic hymns.",
+          "verdict": "False",
+          "explanation": "Rigveda 10.125 is traditionally attributed to Vak Ambhrini. Traditional lists name roughly two dozen women seers (rishikas), including Lopamudra, Ghosha, Apala and Vishvavara, though how many were historical authors is debated."
+        },
+        {
+          "claim": "Vedic mantras work by 'vibration' that activates energy centres in the body.",
+          "verdict": "Later Gloss",
+          "explanation": "In the Vedic period what mattered was exact, correctly performed recitation inside a ritual. Theories of sound as a cosmic creative principle ('shabda-brahman') come centuries later with grammarians such as Bhartrihari (c. 5th century CE), and chakra systems are later still."
+        }
+      ],
+      "skeptics_corner": {
+        "question": "Is Vāk a goddess, a concept, or just 'speech'?",
+        "answer": "All three, depending on the layer. In Rigveda 10.125 she speaks as a goddess. In 10.71 and the Brahmanas she is closer to the power that names and structures. In the Upanishads she is a human faculty ranked below breath. The site shows which layer you are reading.",
+        "vagueness_before": "medium",
+        "status_after": "clarified"
+      },
+      "plain_language": {
+        "avoid_saying": "'Sacred sound vibration'.",
+        "say_instead": "'Speech as a creative power: naming things, shaping ritual, making poetry.'"
+      },
+      "modern_usage_check": {
+        "common_claim": "Chanting Vedic mantras works by vibrating energy centres.",
+        "reality_check": "Vedic mantras were exact ritual formulas, transmitted orally with extreme care. 'Sound vibration' theories and chakra systems are later developments."
+      },
+      "global_comparative_notes": {
+        "parallel_concepts": "Compares naturally with the opening of the Gospel of John ('In the beginning was the Word/Logos') and Stoic philosophy's focus on reasoned speech.",
+        "caution": "These are comparisons of function or question, not evidence of contact or borrowing between traditions."
+      },
+      "scholarly_debates": [
+        "Whether Vak Ambhrini is a historical poet or a literary persona.",
+        "Whether the Rigveda's 'speech as creator' is already an early theory of language."
+      ],
+      "evidence_strength": {
+        "text_reading": "high",
+        "historical_development": "medium",
+        "note": "The hymn's content is clear; later metaphysics of sound should not be read back into it."
+      },
+      "oral_transmission_note": "The Rigveda was memorised and checked using several cross-referencing recitation methods, so wording survived with striking fidelity. Written manuscripts exist only from the medieval period.",
+      "quote_card": "Through me alone anyone eats, sees, breathes, and hears what is spoken.",
+      "further_reading": [
+        "jamison_brereton_2014",
+        "olivelle_1998"
+      ]
+    },
+    {
+      "id": "prana",
+      "term_iast": "prāṇa",
+      "term_devanagari": "प्राण",
+      "category": [
+        "Mind & Body",
+        "Cosmos"
+      ],
+      "related_concepts": [
+        "atman",
+        "manas",
+        "tapas"
+      ],
+      "ui": {
+        "accent_hex": "#2A9D8F",
+        "motif": "A single flowing breath line that thickens and thins; the line is the only element that continues unbroken across all sections.",
+        "surface": "dawn-to-ink"
+      },
+      "pronunciation_and_tldr": {
+        "phonetic_simple": "prah-nuh",
+        "tldr": "Breath and the animating life force that keeps senses, mind, and body functioning.",
+        "common_mispronunciation": "Long first vowel and a short ending: 'prah-nuh', not 'prah-nah' or 'pray-na'.",
+        "audio_file": "audio/prana.mp3"
+      },
+      "etymology": {
+        "root_verb": "pra + √an (forth + to breathe, blow, live)",
+        "literal_sense": "Forward breath or vital respiration.",
+        "linguistic_cognates": "The root √an is cognate with Latin 'anima' (breath, soul) and Greek 'anemos' (wind).",
+        "note_on_certainty": "High confidence: pra + √an is transparent; Latin 'anima' and Greek 'anemos' are relatives."
+      },
+      "earliest_vedic_context": {
+        "citation": "Atharvaveda 11.4.1 & Rigveda 10.168.4",
+        "text_layer": "Samhita Layer (Atharvaveda 11.4 is a separate, somewhat later Samhita; Rigveda 10.168 is a hymn to Wind)",
+        "date_range": "Rigveda c. 1500–1000 BCE; Atharvaveda c. 1200–900 BCE",
+        "devanagari": "प्राणाय नमो यस्य सर्वमिदं वशे । यो भूतः सर्वस्येश्वरो यस्मिन्त्सर्वं प्रतिष्ठितम् ॥",
+        "iast": "prāṇāya namo yasya sarvam idaṃ vaśe | yo bhūtaḥ sarvasyeśvaro yasmin sarvaṃ pratiṣṭhitam ||",
+        "plain_english": "Homage to Prana, under whose control all this rests—who has become lord of all, in whom everything is established.",
+        "explanation": "Atharvaveda 11.4 is an entire hymn to Prana, praised as lord of all that lives. In the Rigveda the wind-god Vata is called the 'self (atman) of the gods' (10.168.4), pairing wind and breath as cosmic and bodily counterparts.",
+        "translation_note": "An older Rigvedic word for life-breath, 'asu', is also in play. 'Prāṇa' becomes dominant later. English 'life force' is a translator's gloss."
+      },
+      "bridge_to_upanishads": {
+        "intro": "How the idea gets from the earliest hymns to the early Upanishads, step by step. Dates are approximate ranges.",
+        "steps": [
+          {
+            "stage": "Rigveda",
+            "text_layer": "Rigveda 10.168.4; 10.125.4",
+            "approx_date": "c. 1200–1000 BCE",
+            "what_changed": "Wind is the 'self of the gods'; breathing is among the things empowered by Speech. Breath and wind are already paired.",
+            "anchor_text": null
+          },
+          {
+            "stage": "Atharvaveda",
+            "text_layer": "Atharvaveda 11.4",
+            "approx_date": "c. 1200–900 BCE",
+            "what_changed": "A whole hymn to Prana: the principle in which everything is established. Breath is promoted from physiology to world-support.",
+            "anchor_text": "prāṇāya namo yasya sarvam idaṃ vaśe"
+          },
+          {
+            "stage": "Aranyakas / early Upanishads",
+            "text_layer": "Chandogya 5.19–24; Brihadaranyaka 1.5.3",
+            "approx_date": "c. 800–500 BCE",
+            "what_changed": "Breath is divided into five functions (prāṇa, apāna, vyāna, udāna, samāna) and eating is reimagined as an offering into the breaths: the sacrifice moves inside the body.",
+            "anchor_text": null
+          },
+          {
+            "stage": "Early Upanishads",
+            "text_layer": "Chandogya 5.1; Kaushitaki 3; Prashna 2",
+            "approx_date": "c. 700–400 BCE",
+            "what_changed": "Prana is argued to be the one faculty that cannot be removed without death, and in Kaushitaki 3 it is identified with the conscious self.",
+            "anchor_text": null
+          }
+        ]
+      },
+      "upanishadic_evolution": {
+        "primary_reference": "Prashna Upanishad 2.1–4 & Chandogya Upanishad 5.1",
+        "shift_summary": "The Upanishads analyze Prana as the bridge between involuntary physiology and conscious awareness, noting that while eyes, ears, and speech rest during deep sleep, Prana stays awake.",
+        "approx_date": "Chandogya: c. 700–500 BCE; Prashna: later (often placed c. 1st century BCE–1st century CE)",
+        "key_passages": [
+          {
+            "ref": "Chandogya 5.1.6–12",
+            "gloss": "The senses quarrel; when breath starts to leave, they all collapse."
+          },
+          {
+            "ref": "Prashna 2",
+            "gloss": "Prana as the one who stays awake when others rest."
+          }
+        ]
+      },
+      "story_or_dialogue": {
+        "title": "The Quarrel Among the Senses",
+        "source": "Chandogya Upanishad 5.1.6–12",
+        "narrative": "Speech, sight, hearing, and mind once argued over who was the most important faculty in the human body. To settle the dispute, each took turns leaving the body for a year. When speech left, the person lived on mute; when sight left, blind; when hearing left, deaf; when mind left, like an infant. But the moment Prana prepared to depart, it uprooted all the other faculties like a spirited horse pulling up its pegs—proving none could function without breath."
+      },
+      "myths_and_fact_checks": [
+        {
+          "claim": "Prana in the Vedas refers to a mystical aura or chakra energy system.",
+          "verdict": "Anachronistic",
+          "explanation": "The classical chakra model belongs to much later Tantric texts (centuries after the Vedas). In Vedic texts, Prana refers directly to respiration, wind, and biological vitality."
+        },
+        {
+          "claim": "Prana is just oxygen, or just qi by another name.",
+          "verdict": "Partial / Modern Gloss",
+          "explanation": "Vedic prana includes breath, wind and vitality, but it is not a measured gas or a mapped energy system. Qi and prana overlap in function; they are separate concepts in separate cultures."
+        }
+      ],
+      "skeptics_corner": {
+        "question": "Is prana 'life force' as a real thing, or just a metaphor for breathing?",
+        "answer": "For the texts, prana begins as something you can observe: breath, wind, what stops at death. The 'life force' reading comes from an argument: if breath stops, everything stops, so breath must be what holds the person together. The Quarrel of the Senses story tests that by removing each faculty in turn. It is closer to a thought experiment than a claim about a hidden energy.",
+        "vagueness_before": "medium-high",
+        "status_after": "clarified"
+      },
+      "plain_language": {
+        "avoid_saying": "'Universal life energy' or 'subtle energy'.",
+        "say_instead": "'Breath, and by extension whatever keeps a body alive.'"
+      },
+      "modern_usage_check": {
+        "common_claim": "Pranayama directs prana through energy channels in the body.",
+        "reality_check": "Breath-control practice appears in some later Upanishads (for example Shvetashvatara 2.8–9) and is systematised much later in medieval hatha yoga texts. The channel-and-chakra model is not Vedic."
+      },
+      "global_comparative_notes": {
+        "parallel_concepts": "Directly parallels Greek 'pneuma' (breath/spirit), Hebrew 'ruach' (wind/breath), and Chinese 'qi' (vital breath/energy).",
+        "caution": "These are comparisons of function or question, not evidence of contact or borrowing between traditions."
+      },
+      "scholarly_debates": [
+        "How the older word 'asu' relates to prana as the dominant term.",
+        "Whether the five-fold breath scheme arises from ritual logic or from physiological observation."
+      ],
+      "evidence_strength": {
+        "text_reading": "high",
+        "historical_development": "medium",
+        "note": "Breath meanings are secure; 'subtle energy' interpretations are not text-based."
+      },
+      "quote_card": "Remove sight, speech, or hearing and you live on. Remove breath and nothing is left to remove.",
+      "further_reading": [
+        "olivelle_1998",
+        "witzel_2003"
+      ]
+    },
+    {
+      "id": "atman",
+      "term_iast": "ātman",
+      "term_devanagari": "आत्मन्",
+      "category": [
+        "Mind & Body",
+        "Metaphysics"
+      ],
+      "related_concepts": [
+        "brahman",
+        "prana",
+        "manas"
+      ],
+      "ui": {
+        "accent_hex": "#F1E4B3",
+        "motif": "A single bright point at the centre of rings that dim as the reader moves outward; all alignment is centred in this section.",
+        "surface": "ink"
+      },
+      "pronunciation_and_tldr": {
+        "phonetic_simple": "aht-mun",
+        "tldr": "Starts in the Vedas as 'breath' or 'oneself', and evolves in the Upanishads into the innermost witness of consciousness.",
+        "common_mispronunciation": "Long first vowel: 'aat-mun'. Not 'at-man' and not related to 'atom'.",
+        "audio_file": "audio/atman.mp3"
+      },
+      "etymology": {
+        "root_verb": "Linked historically to √an (to breathe) or √at (to move/wander)",
+        "literal_sense": "Breath, vital essence, or reflexive self ('oneself').",
+        "linguistic_cognates": "Often linked to Germanic words for breath (German 'Atem', Old English 'æthm'), but the origin of ātman is genuinely disputed.",
+        "note_on_certainty": "Low-to-medium confidence: the origin of ātman is debated, and links to Germanic 'Atem' are suggestive rather than settled."
+      },
+      "earliest_vedic_context": {
+        "citation": "Rigveda 1.115.1",
+        "text_layer": "Rigveda Samhita (Mandala 1)",
+        "date_range": "c. 1500–1000 BCE",
+        "devanagari": "सूर्य आत्मा जगतस्तस्थुषश्च ॥",
+        "iast": "sūrya ātmā jagatas tasthuṣaś ca ||",
+        "plain_english": "The Sun is the animating self (Atman) of all that moves and all that stands still.",
+        "explanation": "In the Rigveda, Atman often means vital breath, animating essence, or simply a reflexive pronoun ('himself/itself').",
+        "translation_note": "In the Rigveda ātman also works as an ordinary reflexive ('oneself'). Rendering it as 'Self' with a capital S is a translator's decision that builds in later philosophy."
+      },
+      "bridge_to_upanishads": {
+        "intro": "How the idea gets from the earliest hymns to the early Upanishads, step by step. Dates are approximate ranges.",
+        "steps": [
+          {
+            "stage": "Rigveda",
+            "text_layer": "Rigveda 1.115.1; 1.164.4; 10.168.4",
+            "approx_date": "c. 1300–1000 BCE",
+            "what_changed": "The Sun is the animating self of all that moves and stands; a riddle asks 'where is the ātman of the earth?'; the wind is the self of the gods. Ātman = animating principle, outside as well as inside.",
+            "anchor_text": "sūrya ātmā jagatas tasthuṣaś ca"
+          },
+          {
+            "stage": "Brahmanas",
+            "text_layer": "Shatapatha Brahmana (fire-altar construction)",
+            "approx_date": "c. 900–700 BCE",
+            "what_changed": "In the great fire-altar ritual the sacrificer 'builds himself' a new self through the altar: ritual and self are now linked.",
+            "anchor_text": null
+          },
+          {
+            "stage": "Early Upanishads",
+            "text_layer": "Brihadaranyaka 1.4.1",
+            "approx_date": "c. 700–500 BCE",
+            "what_changed": "The creation story is retold with the Self as the first being: 'In the beginning this was only the Self in the form of a person.'",
+            "anchor_text": "ātmaivedam agra āsīt"
+          },
+          {
+            "stage": "Early Upanishads",
+            "text_layer": "Brihadaranyaka 2.4; Chandogya 6.8.7",
+            "approx_date": "c. 700–500 BCE",
+            "what_changed": "Yajnavalkya tells Maitreyi the Self is to be seen and heard; Uddalaka tells Shvetaketu 'tat tvam asi' ('you are that'). The inward turn is complete.",
+            "anchor_text": "tat tvam asi"
+          }
+        ]
+      },
+      "upanishadic_evolution": {
+        "primary_reference": "Brihadaranyaka Upanishad 2.4 & Chandogya Upanishad 6.8",
+        "shift_summary": "Upanishadic thinkers turned inquiry inward, stripping away body, social role, and fluctuating thoughts to ask: 'Who is the observer behind every experience?'",
+        "approx_date": "Brihadaranyaka & Chandogya: c. 700–500 BCE",
+        "key_passages": [
+          {
+            "ref": "Brihadaranyaka 2.4",
+            "gloss": "The Self is what makes anything dear, and is itself to be known."
+          },
+          {
+            "ref": "Chandogya 6.8.7",
+            "gloss": "'Tat tvam asi': the first statement of identity between self and ultimate reality."
+          }
+        ]
+      },
+      "story_or_dialogue": {
+        "title": "Indra and Virochana's Hundred-Year Lesson",
+        "source": "Chandogya Upanishad 8.7–12",
+        "narrative": "Indra (leader of the gods) and Virochana (leader of the Asuras) study under Prajapati to learn the Atman. Prajapati first has them look at their reflection in a bowl of water; Virochana leaves satisfied that the body is the self. Indra doubts the answer before even reaching home (a reflection is injured when the body is) and returns. Over 101 years of study he is taught, in turn, the dreaming self, then the deep-sleep self, and finally the witnessing awareness that is none of these (32 years for each of the first three stages, then 5 more)."
+      },
+      "myths_and_fact_checks": [
+        {
+          "claim": "Atman means a person's individual ego or personality surviving intact.",
+          "verdict": "False",
+          "explanation": "The Upanishads explicitly distinguish Atman from ego (ahamkara) and fluctuating mental states, defining it as the awareness that observes thoughts rather than the personality itself."
+        },
+        {
+          "claim": "Atman means 'soul' in the Christian sense.",
+          "verdict": "Misleading",
+          "explanation": "Atman is not usually a personal, memory-bearing individual that persists. It is the witnessing awareness behind experience. Buddhism later rejects atman altogether (anatta), which shows how contested the idea was."
+        }
+      ],
+      "skeptics_corner": {
+        "question": "Is Atman just 'soul' or 'consciousness' with a Sanskrit label?",
+        "answer": "Neither word fits. 'Soul' implies a personal immortal individual; 'consciousness' sounds like a mental process. The Upanishadic claim is narrower: there is a witnessing awareness that stays constant when body, thoughts and personality change. Whether that is true is a philosophical question. What it meant historically is clear: the end of a search that began with breath and passed through body, dream and deep sleep.",
+        "vagueness_before": "high",
+        "status_after": "clarified"
+      },
+      "plain_language": {
+        "avoid_saying": "'Your higher self' or 'divine spark'.",
+        "say_instead": "'The observing awareness behind experience (that is the Upanishadic claim).'"
+      },
+      "modern_usage_check": {
+        "common_claim": "Atman is the personality that reincarnates, carrying your memories.",
+        "reality_check": "In the Upanishads the Self is explicitly distinguished from ego, thoughts and personality. What the texts say continues through rebirth is argued over, and varies by text."
+      },
+      "global_comparative_notes": {
+        "parallel_concepts": "Resonates with the Delphic maxim 'Know thyself' and later philosophical questions around the 'hard problem of consciousness' and the observing subject.",
+        "caution": "These are comparisons of function or question, not evidence of contact or borrowing between traditions."
+      },
+      "scholarly_debates": [
+        "Whether early 'breath/self' meanings developed into the metaphysical Self gradually from within Vedic thought, or with external prompting.",
+        "The direction and timing of the Buddhist rejection of ātman in relation to the Upanishads."
+      ],
+      "evidence_strength": {
+        "text_reading": "high",
+        "historical_development": "medium-low",
+        "note": "The Upanishadic passages are clear; the pace and cause of the development is the subject of live scholarly debate."
+      },
+      "quote_card": "The search for the self begins with a reflection in a bowl of water and ends with whoever is watching.",
+      "further_reading": [
+        "olivelle_1998",
+        "witzel_2003",
+        "flood_1996"
+      ]
+    },
+    {
+      "id": "brahman",
+      "term_iast": "brahman",
+      "term_devanagari": "ब्रह्मन्",
+      "category": [
+        "Metaphysics",
+        "Language"
+      ],
+      "related_concepts": [
+        "atman",
+        "vak",
+        "satya"
+      ],
+      "ui": {
+        "accent_hex": "#0F1B4D",
+        "motif": "A slowly expanding field of dots drawn from the root meaning 'to expand'; the field covers the whole viewport in the Upanishad section.",
+        "surface": "ink"
+      },
+      "pronunciation_and_tldr": {
+        "phonetic_simple": "bruh-mun",
+        "tldr": "Begins in the Rigveda as the sacred power of poetic formulation, and expands in the Upanishads into the fundamental ground of all existence.",
+        "common_mispronunciation": "'bruh-mun'. Three similar-looking words are different: brahman (principle), Brahmā (creator god), Brāhmaṇa (priest or ritual text).",
+        "audio_file": "audio/brahman.mp3"
+      },
+      "etymology": {
+        "root_verb": "√bṛh (to grow, swell, expand, make strong)",
+        "literal_sense": "Expansion, swelling poetic utterance, or foundational support.",
+        "linguistic_cognates": "Distinguished grammatically in Sanskrit from the creator deity 'Brahmā' (masculine) and the social class 'Brāhmaṇa'.",
+        "note_on_certainty": "Medium confidence: √bṛh ('to grow') is the traditional derivation, but scholars such as Jan Gonda debate whether the core sense is 'formulation', 'power' or 'expansion'."
+      },
+      "earliest_vedic_context": {
+        "citation": "Rigveda 1.164.35",
+        "text_layer": "Rigveda Samhita (Mandala 1, the 'riddle hymn')",
+        "date_range": "c. 1500–1000 BCE",
+        "devanagari": "इयं वेदिः परो अन्तः पृथिव्या अयं यज्ञो भुवनस्य नाभिः । अयं सोमो वृष्णो अश्वस्य रेतो ब्रह्मायं वाचः परमं व्योम ॥",
+        "iast": "iyaṃ vediḥ paro antaḥ pṛthivyā ayaṃ yajño bhuvanasya nābhiḥ | ayaṃ somo vṛṣṇo aśvasya reto brahmāyaṃ vācaḥ paramaṃ vyoma ||",
+        "plain_english": "This altar is the farthest edge of the earth; this sacrifice is the navel of the world; this Soma is the seed of the potent stallion; this Brahman is the highest heaven of Speech.",
+        "explanation": "In early hymns, neuter 'brahman' is a powerful, well-crafted sacred formulation that connects human intention with the workings of the cosmos. Here it is placed alongside altar, sacrifice and speech as something that holds the world together.",
+        "translation_note": "Translators disagree whether brahman here means 'sacred formulation', 'the priestly power' or something larger. That ambiguity is the point: the word was already stretching."
+      },
+      "bridge_to_upanishads": {
+        "intro": "How the idea gets from the earliest hymns to the early Upanishads, step by step. Dates are approximate ranges.",
+        "steps": [
+          {
+            "stage": "Rigveda",
+            "text_layer": "Rigveda 2.23.1 (Brahmanaspati); 1.164.35",
+            "approx_date": "c. 1500–1000 BCE",
+            "what_changed": "Brahman is a powerful formulation, and Brahmanaspati is 'lord of the formulation'. The word is already linked to altar, sacrifice and speech.",
+            "anchor_text": "brahmāyaṃ vācaḥ paramaṃ vyoma"
+          },
+          {
+            "stage": "Atharvaveda",
+            "text_layer": "Atharvaveda 10.7–8 (Skambha hymns)",
+            "approx_date": "c. 1200–900 BCE",
+            "what_changed": "Poets search for the cosmic 'prop' (skambha) in which everything is established, sometimes calling it brahman. The question becomes: what supports it all?",
+            "anchor_text": null
+          },
+          {
+            "stage": "Brahmanas",
+            "text_layer": "Shatapatha Brahmana",
+            "approx_date": "c. 900–700 BCE",
+            "what_changed": "Brahman is treated as the power inherent in the ritual and connected to Prajapati's creative speech. The ritual holds the cosmos, so the power in the ritual is the cosmos's support.",
+            "anchor_text": null
+          },
+          {
+            "stage": "Early Upanishads",
+            "text_layer": "Chandogya 3.14.1; Brihadaranyaka 1.4.10; Taittiriya 3.1.1",
+            "approx_date": "c. 700–500 BCE",
+            "what_changed": "'All this is brahman' and 'I am brahman': the support-of-everything is now identified with the inner Self. Taittiriya 3.1.1 defines brahman as that from which beings are born, by which they live, and into which they return.",
+            "anchor_text": "sarvaṃ khalv idaṃ brahma"
+          }
+        ]
+      },
+      "upanishadic_evolution": {
+        "primary_reference": "Chandogya Upanishad 3.14.1 & Taittiriya Upanishad 3.1.1",
+        "shift_summary": "By the Upanishadic period, Brahman expands from the power of sacred speech into the infinite source from which all beings emerge, in which they live, and into which they return.",
+        "approx_date": "Chandogya & Brihadaranyaka: c. 700–500 BCE; Taittiriya: c. 6th–5th century BCE (debated)",
+        "key_passages": [
+          {
+            "ref": "Chandogya 3.14.1",
+            "gloss": "All this is brahman."
+          },
+          {
+            "ref": "Taittiriya 3.1.1",
+            "gloss": "That from which beings are born, by which they live, into which they return."
+          },
+          {
+            "ref": "Brihadaranyaka 2.3.6",
+            "gloss": "'Not this, not this': brahman cannot be described by positive statements."
+          }
+        ]
+      },
+      "story_or_dialogue": {
+        "title": "Salt Dissolved in Water",
+        "source": "Chandogya Upanishad 6.13.1–3",
+        "narrative": "To help his son Shvetaketu understand how an invisible underlying reality pervades everything, Uddalaka Aruni asks him to drop a lump of salt into a bowl of water overnight. The next morning, Shvetaketu cannot see or pick up the salt, yet tasting the top, middle, and bottom proves it pervades every drop—illustrating how Brahman is unseen yet present throughout existence."
+      },
+      "myths_and_fact_checks": [
+        {
+          "claim": "Brahman, Brahma, and Brahmin are the exact same word and concept.",
+          "verdict": "Common Confusion",
+          "explanation": "In Sanskrit, 'Brahman' (neuter) is the infinite ground of reality; 'Brahmā' (masculine) is a later mythological creator deity; and 'Brāhmaṇa' (Brahmin) refers to a priestly scholar or ritual text."
+        },
+        {
+          "claim": "Brahman is the Hindu word for God.",
+          "verdict": "Misleading",
+          "explanation": "The Upanishads describe brahman as an impersonal ground ('neti neti', not this, not this) but also, in later texts such as the Shvetashvatara, as a personal Lord. Later schools (Advaita, Vishishtadvaita, Dvaita) disagree sharply on which is primary."
+        }
+      ],
+      "skeptics_corner": {
+        "question": "How does 'sacred poem' become 'infinite ground of reality'? That is a huge jump.",
+        "answer": "It is a jump, but a traceable one in four steps. (1) Brahman is the powerful formulation that makes the sacrifice work. (2) The sacrifice is said to sustain the cosmos, so the formulation's power is the cosmos's sustaining power. (3) Late poets (the Skambha hymns) search for the support of everything. (4) The Upanishads answer that this support is what brahman always meant, and it is also your own ātman. Steps 1 and 2 are Brahmanic logic; 3 and 4 are Upanishadic innovation.",
+        "vagueness_before": "high",
+        "status_after": "clarified"
+      },
+      "plain_language": {
+        "avoid_saying": "'The Absolute', 'cosmic consciousness' or 'the universe is God'.",
+        "say_instead": "'The single underlying reality that Upanishadic thinkers claim everything depends on. It is a claim, not an observation.'"
+      },
+      "modern_usage_check": {
+        "common_claim": "Brahman is universal consciousness.",
+        "reality_check": "'Consciousness' as the default translation owes much to later Vedanta and to 19th-century European translators. Early Upanishads call brahman satya, knowledge, infinity (Taittiriya 2.1.1), among many descriptions."
+      },
+      "global_comparative_notes": {
+        "parallel_concepts": "Often compared by historians of philosophy to Spinoza's 'Substance' (Deus sive Natura) or Anaximander's 'Apeiron' (the boundless source).",
+        "caution": "These are comparisons of function or question, not evidence of contact or borrowing between traditions."
+      },
+      "scholarly_debates": [
+        "Whether the original sense of brahman is 'formulation', 'power' or 'expansion'.",
+        "Whether Upanishadic brahman-ātman identity is strict monism or something subtler; later Vedanta schools take very different positions."
+      ],
+      "evidence_strength": {
+        "text_reading": "medium",
+        "historical_development": "medium",
+        "note": "Early meanings are hard to fix; the four-step bridge is a scholarly reconstruction from scattered texts."
+      },
+      "quote_card": "From 'the power of a well-made poem' to 'what everything stands on': one word, four steps.",
+      "further_reading": [
+        "gonda_1950",
+        "olivelle_1998",
+        "witzel_2003"
+      ]
+    },
+    {
+      "id": "maya",
+      "term_iast": "māyā",
+      "term_devanagari": "माया",
+      "category": [
+        "Metaphysics",
+        "Cosmos"
+      ],
+      "related_concepts": [
+        "rta",
+        "satya",
+        "brahman"
+      ],
+      "ui": {
+        "accent_hex": "#B03A7A",
+        "motif": "Overlapping translucent shapes that resolve into a single form only when the reader taps; the motif intentionally shifts without ever fully becoming 'unreal'.",
+        "surface": "dawn-to-ink"
+      },
+      "pronunciation_and_tldr": {
+        "phonetic_simple": "mah-yah",
+        "tldr": "Means 'extraordinary skill, artifice, or form-making power' in the Rigveda, before later philosophy reinterpreted it as cosmic illusion.",
+        "common_mispronunciation": "'mah-yah', long vowel in both syllables. Not 'may-uh' (as in Mayan).",
+        "audio_file": "audio/maya.mp3"
+      },
+      "etymology": {
+        "root_verb": "√mā (to measure, fashion, build, form)",
+        "literal_sense": "Measuring out, craftsmanship, or creative power.",
+        "linguistic_cognates": "Shares the Indo-European root *meh₁- with English 'measure', 'meter', and 'moon'.",
+        "note_on_certainty": "Medium confidence: derivation from √mā ('to measure, form') is common but the word's earliest history is debated."
+      },
+      "earliest_vedic_context": {
+        "citation": "Rigveda 6.47.18",
+        "text_layer": "Rigveda Samhita (Mandala 6)",
+        "date_range": "c. 1500–1000 BCE",
+        "devanagari": "रूपंरूपं प्रतिरूपो बभूव तदस्य रूपं प्रतिचक्षणाय । इन्द्रो मायाभिः पुरुरूप ईयते ॥",
+        "iast": "rūpaṃ-rūpaṃ pratirūpo babhūva tad asya rūpaṃ praticakṣaṇāya | indro māyābhiḥ pururūpa īyate ||",
+        "plain_english": "To every form he has become the counter-form; that form of his is meant to be seen. Through his creative powers (Mayas), Indra moves in many forms.",
+        "explanation": "In the Rigveda, Maya is not 'unreality'—it is the marvelous skill by which cosmic forces take shape or shift appearances.",
+        "translation_note": "In the Rigveda māyā ranges from 'wondrous craft' to 'trick'. Indra's mayas are skilful; those of his enemies are deceits he destroys (1.32.4). Both senses exist from the start."
+      },
+      "bridge_to_upanishads": {
+        "intro": "How the idea gets from the earliest hymns to the early Upanishads, step by step. Dates are approximate ranges.",
+        "steps": [
+          {
+            "stage": "Rigveda",
+            "text_layer": "Rigveda 6.47.18; 1.32.4; 5.85",
+            "approx_date": "c. 1500–1000 BCE",
+            "what_changed": "Gods use māyā to take shapes (Indra, Varuna); enemies use it to trick. The word means creative power and deception side by side.",
+            "anchor_text": "indro māyābhiḥ pururūpa īyate"
+          },
+          {
+            "stage": "Atharvaveda",
+            "text_layer": "Atharvaveda (spells against demons)",
+            "approx_date": "c. 1200–900 BCE",
+            "what_changed": "The Atharvaveda's magical register pushes māyā toward 'trick' and 'sorcery' in a more everyday sense.",
+            "anchor_text": null
+          },
+          {
+            "stage": "Early Upanishads",
+            "text_layer": "Brihadaranyaka 2.5.19",
+            "approx_date": "c. 700–500 BCE",
+            "what_changed": "The Upanishad quotes the Indra verse (6.47.18) and applies it to the Self: one reality takes many forms through māyā.",
+            "anchor_text": "rūpaṃ rūpaṃ pratirūpo babhūva"
+          },
+          {
+            "stage": "Later Upanishads, then Vedanta",
+            "text_layer": "Shvetashvatara 4.9–10; later Gaudapada & Shankara",
+            "approx_date": "Shvetashvatara: c. 300 BCE–100 CE; Shankara: c. 8th c. CE",
+            "what_changed": "Shvetashvatara calls nature 'māyā' and its divine maker the 'māyin'. Advaita Vedanta then builds the doctrine that multiplicity is ultimately appearance.",
+            "anchor_text": "māyāṃ tu prakṛtiṃ vidyān māyinaṃ tu maheśvaram"
+          }
+        ]
+      },
+      "upanishadic_evolution": {
+        "primary_reference": "Shvetashvatara Upanishad 4.10 & Brihadaranyaka Upanishad 2.5.19",
+        "shift_summary": "Later Upanishads begin linking Maya to nature's creative artistry (Prakriti), which centuries later Advaita Vedanta thinkers developed into the doctrine that everyday appearances veil non-dual reality.",
+        "approx_date": "Brihadaranyaka: c. 700–500 BCE; Shvetashvatara: c. 300 BCE–100 CE (debated); Advaita development: c. 6th–8th c. CE",
+        "key_passages": [
+          {
+            "ref": "Brihadaranyaka 2.5.19",
+            "gloss": "Quotes Indra's many forms through maya and applies it to the Self."
+          },
+          {
+            "ref": "Shvetashvatara 4.10",
+            "gloss": "Nature is maya; the great Lord is its master."
+          }
+        ]
+      },
+      "story_or_dialogue": {
+        "title": "Indra's Many Forms, and the Tricks He Destroys",
+        "source": "Rigveda 6.47.18 & 1.32.4",
+        "narrative": "Rigveda 6.47.18 says Indra goes about in many forms through his mayas, because each form is a counter-image meant to be seen. In 1.32.4, after killing the serpent Vritra, Indra also destroys the mayas (tricks) of the trickster-demons. So the same word names a god's marvellous craft and a rival's deceit. Centuries later, the Brihadaranyaka Upanishad (2.5.19) quotes the 6.47.18 verse and applies it to the Self appearing as many forms."
+      },
+      "myths_and_fact_checks": [
+        {
+          "claim": "The early Vedas teach that the physical world is a fake hologram or Matrix simulation.",
+          "verdict": "False / Later Interpretation",
+          "explanation": "Early Vedic hymns celebrate the physical world, rivers, dawn, and life as real and structured by Rta. Framing Maya as world-illusion belongs to much later Vedantic philosophy."
+        },
+        {
+          "claim": "Upanishads teach that the world is an illusion.",
+          "verdict": "Mostly Later Interpretation",
+          "explanation": "The Upanishads speak of one reality appearing as many forms, and Shvetashvatara 4.10 equates maya with nature (prakriti) wielded by a divine maker. The 'world is ultimately unreal' reading is developed by Advaita Vedanta (Gaudapada, then Shankara, c. 8th century CE), and even there it comes with levels of reality, not 'nothing matters'."
+        }
+      ],
+      "skeptics_corner": {
+        "question": "If māyā originally meant 'skill', how did it become 'illusion'? That sounds like a reversal.",
+        "answer": "Not a reversal, a shift in emphasis. A craftsman's skill makes things appear; a magician's skill makes things appear that are not what they seem. The Rigveda already uses māyā for both. Upanishadic thinkers focus on the 'appearing as many' side. Shankara then argues that the multiplicity is not ultimately real. The Vedic poets never make that last claim.",
+        "vagueness_before": "high",
+        "status_after": "clarified"
+      },
+      "plain_language": {
+        "avoid_saying": "'The world is an illusion' (without saying who argued that and when).",
+        "say_instead": "'Maya began as creative craft; later Vedanta used it to say the many forms are appearances of one reality.'"
+      },
+      "modern_usage_check": {
+        "common_claim": "'It's all maya' means nothing matters and life is a dream.",
+        "reality_check": "Advaita Vedanta distinguishes levels of reality: everyday experience is valid for everyday purposes. It does not claim that ethics or suffering are unreal."
+      },
+      "global_comparative_notes": {
+        "parallel_concepts": "Parallels Plato's Allegory of the Cave (the distinction between changing appearances and underlying truth) in its later philosophical phase.",
+        "caution": "These are comparisons of function or question, not evidence of contact or borrowing between traditions."
+      },
+      "scholarly_debates": [
+        "How strongly 'illusion' is already present in Rigvedic māyā.",
+        "Whether Shvetashvatara's māyā is close to Samkhya's prakriti."
+      ],
+      "evidence_strength": {
+        "text_reading": "high",
+        "historical_development": "high",
+        "note": "Of the ten terms this has one of the clearest, best-documented later reinterpretations."
+      },
+      "quote_card": "In the Rigveda, maya is what a god uses to be many things. It takes Shankara to ask whether the many things are real.",
+      "further_reading": [
+        "jamison_brereton_2014",
+        "olivelle_1998",
+        "witzel_2003"
+      ]
+    },
+    {
+      "id": "karman",
+      "term_iast": "karman",
+      "term_devanagari": "कर्मन्",
+      "category": [
+        "Ethics",
+        "Discipline"
+      ],
+      "related_concepts": [
+        "rta",
+        "manas",
+        "satya"
+      ],
+      "ui": {
+        "accent_hex": "#8A5A3C",
+        "motif": "A thread woven into cloth: single strands in the Rigveda section, a visible pattern forming by the Upanishad section.",
+        "surface": "dawn-to-ink"
+      },
+      "pronunciation_and_tldr": {
+        "phonetic_simple": "kur-mun",
+        "tldr": "Simply means 'action, work, or ritual deed' in the early Vedas, before the Upanishads linked intention and action to personal becoming.",
+        "common_mispronunciation": "Short 'a' as in 'but': 'kur-mun'. Not 'car-ma'. The English word 'karma' is the nominative form; the stem is 'karman'.",
+        "audio_file": "audio/karman.mp3"
+      },
+      "etymology": {
+        "root_verb": "√kṛ (to do, make, perform, act)",
+        "literal_sense": "Deed, work, or performance.",
+        "linguistic_cognates": "Sanskrit √kṛ descends from Proto-Indo-European *kʷer- ('to make'); Lithuanian 'kùrti' ('to build') is a relative. Latin 'creare' and English 'create' sound similar but come from a different root, so they are not true cousins.",
+        "note_on_certainty": "Medium confidence on deep reconstruction; high confidence on √kṛ 'to do, make'."
+      },
+      "earliest_vedic_context": {
+        "citation": "Rigveda 1.22.19 & 10.22.8",
+        "text_layer": "Rigveda Samhita",
+        "date_range": "c. 1500–1000 BCE",
+        "devanagari": "विष्णोः कर्माणि पश्यत यतो व्रतानि पस्पशे ॥",
+        "iast": "viṣṇoḥ karmāṇi paśyata yato vratāni paspaśe ||",
+        "plain_english": "Look upon the deeds (Karmani) of Vishnu, through which he established his ordinances.",
+        "explanation": "Throughout the Rigveda, karman refers to heroic deeds, daily labour, or precise ritual acts, not a cosmic ledger of past-life rewards. Rigveda 10.22.8 even calls an outsider 'akarman' ('without rites'). One early hint of afterlife consequences appears in 10.14.8, where the departed meets his accumulated ritual merit (ishtapurta) in the highest heaven.",
+        "translation_note": "'Karman' is neutral: it means 'action' or 'deed' whether good or bad. The English habit of saying 'bad karma' as a noun is a modern shift."
+      },
+      "bridge_to_upanishads": {
+        "intro": "How the idea gets from the earliest hymns to the early Upanishads, step by step. Dates are approximate ranges.",
+        "steps": [
+          {
+            "stage": "Rigveda",
+            "text_layer": "Rigveda 1.22.19; 10.14.8; 10.22.8",
+            "approx_date": "c. 1500–1000 BCE",
+            "what_changed": "Karman = deed (heroic, daily, ritual). One funeral hymn hints that ritual merit (iṣṭāpūrta) awaits the departed in heaven.",
+            "anchor_text": "viṣṇoḥ karmāṇi paśyata"
+          },
+          {
+            "stage": "Brahmanas",
+            "text_layer": "Shatapatha Brahmana",
+            "approx_date": "c. 900–700 BCE",
+            "what_changed": "Ritual deeds build up a reward in the next world, but there is anxiety: you can 'die again' there (punarmṛtyu). Ritual knowledge is meant to prevent re-death.",
+            "anchor_text": null
+          },
+          {
+            "stage": "Early Upanishads",
+            "text_layer": "Chandogya 5.3–10; Brihadaranyaka 6.2",
+            "approx_date": "c. 700–500 BCE",
+            "what_changed": "The 'two paths' teaching links conduct to what happens after death, and it is delivered by a king, Pravahana Jaivali, to a Brahmin. The first clear karma-and-rebirth doctrine is voiced outside the priestly mainstream.",
+            "anchor_text": null
+          },
+          {
+            "stage": "Early Upanishads",
+            "text_layer": "Brihadaranyaka 3.2.13; 4.4.5",
+            "approx_date": "c. 700–500 BCE",
+            "what_changed": "Yajnavalkya and Artabhaga discuss karma in private; 4.4.5 ties desire, resolve, deed and what one becomes. Action is now about character, not just ritual.",
+            "anchor_text": "yathākārī yathācārī tathā bhavati"
+          }
+        ]
+      },
+      "upanishadic_evolution": {
+        "primary_reference": "Brihadaranyaka Upanishad 4.4.5",
+        "shift_summary": "The Brihadaranyaka Upanishad marks a turning point in human ethics by shifting focus from external ritual acts to inner desire and character: 'As one acts, so one becomes.'",
+        "approx_date": "Brihadaranyaka: c. 700–500 BCE",
+        "key_passages": [
+          {
+            "ref": "Brihadaranyaka 4.4.5",
+            "gloss": "As one acts, as one behaves, so one becomes."
+          },
+          {
+            "ref": "Chandogya 5.10.7",
+            "gloss": "Those of pleasant conduct enter a pleasant birth; those of foul conduct, a foul one."
+          }
+        ]
+      },
+      "story_or_dialogue": {
+        "title": "Yajnavalkya and Artabhaga's Private Conversation",
+        "source": "Brihadaranyaka Upanishad 3.2.13",
+        "narrative": "During a crowded philosophical debate at King Janaka's court, the thinker Artabhaga asks Yajnavalkya what remains of a person after death when voice goes into fire, breath into wind, and body into earth. Yajnavalkya takes him aside in private so they can speak freely—and the two conclude that what shapes a person's trajectory is Karma: wholesome action makes one wholesome, harmful action makes one harmful."
+      },
+      "myths_and_fact_checks": [
+        {
+          "claim": "Karma in Indian philosophy means fatalistic helplessness ('you cannot change your destiny').",
+          "verdict": "False",
+          "explanation": "In Brihadaranyaka Upanishad 4.4.5, Karma is explicitly linked to human agency: desire shapes resolve (kratu), resolve shapes action, and action shapes character."
+        },
+        {
+          "claim": "'What goes around comes around': karma is instant cosmic payback.",
+          "verdict": "Pop Version",
+          "explanation": "Early texts speak of long-term results (afterlife, rebirth) and of character-shaping, not tit-for-tat. 'Bad karma' as a noun that the universe delivers is a modern English usage."
+        }
+      ],
+      "skeptics_corner": {
+        "question": "Is the 'karma' people talk about today actually in the Vedas?",
+        "answer": "Not in the Samhitas. In the Rigveda it means 'deed', often ritual. In the later Vedic world, ritual deeds build up a heavenly reward, with a worry about 'dying again'. Only in the early Upanishads does karma become tied to rebirth and to what kind of person you become. The cosmic-payback version is later and was shaped by Buddhist and Hindu doctrines and 19th-century European retellings. This is one of the cleanest gaps between popular belief and the text.",
+        "vagueness_before": "medium (high in popular use)",
+        "status_after": "clarified"
+      },
+      "plain_language": {
+        "avoid_saying": "'The universe is keeping score.'",
+        "say_instead": "'Deeds and their effects: first ritual acts, later conduct and intention shaping who you become.'"
+      },
+      "modern_usage_check": {
+        "common_claim": "Karma means your fate is fixed by your past.",
+        "reality_check": "Brihadaranyaka 4.4.5 ties karma to desire and resolve, which are acts of agency. The fatalistic reading is a later popular one."
+      },
+      "global_comparative_notes": {
+        "parallel_concepts": "Closely aligns with Aristotle's virtue ethics in the Nicomachean Ethics—the principle that repeated actions build settled character.",
+        "caution": "These are comparisons of function or question, not evidence of contact or borrowing between traditions."
+      },
+      "scholarly_debates": [
+        "Whether karma-and-rebirth has Vedic roots (Herman Tull) or came largely from eastern non-Vedic cultures (Johannes Bronkhorst's 'Greater Magadha' thesis).",
+        "How far Buddhist and Jain systems (c. 5th century BCE) and the Upanishads influenced one another."
+      ],
+      "evidence_strength": {
+        "text_reading": "high",
+        "historical_development": "low-medium",
+        "note": "What each text says is clear. Where the doctrine came from is among the most debated questions in early Indian history."
+      },
+      "quote_card": "It took centuries for 'deed' to become 'destiny', and the Upanishads put a king in the story.",
+      "further_reading": [
+        "tull_1989",
+        "bronkhorst_2007",
+        "olivelle_1998"
+      ]
+    },
+    {
+      "id": "manas",
+      "term_iast": "manas",
+      "term_devanagari": "मनस्",
+      "category": [
+        "Mind & Body",
+        "Language"
+      ],
+      "related_concepts": [
+        "atman",
+        "prana",
+        "vak"
+      ],
+      "ui": {
+        "accent_hex": "#3E78B2",
+        "motif": "Fine reins and lines that scatter outward in the senses section and gather to one point in the Upanishad section.",
+        "surface": "dawn-to-ink"
+      },
+      "pronunciation_and_tldr": {
+        "phonetic_simple": "muh-nus",
+        "tldr": "Mind, thought, intention, and attention—the restless faculty that connects sense impressions to decision-making.",
+        "common_mispronunciation": "Short vowels: 'muh-nus'. Not 'may-nus' or 'mah-nas'.",
+        "audio_file": "audio/manas.mp3"
+      },
+      "etymology": {
+        "root_verb": "√man (to think, intend, reflect, remember)",
+        "literal_sense": "Thought, intention, or mental faculty.",
+        "linguistic_cognates": "Direct Indo-European cousin of English 'mind', Latin 'mens' (mental), and Greek 'menos' (spirit).",
+        "note_on_certainty": "High confidence: √man is secure; related to 'mind', 'mental', Latin 'mens', and Sanskrit 'mantra' ('instrument of thought')."
+      },
+      "earliest_vedic_context": {
+        "citation": "Rigveda 10.129.4",
+        "text_layer": "Rigveda Samhita (Nasadiya Sukta)",
+        "date_range": "c. 1500–1000 BCE (Mandala 10 is among the latest)",
+        "devanagari": "कामस्तदग्रे समवर्तताधि मनसो रेतः प्रथमं यदासीत् ॥",
+        "iast": "kāmas tad agre sam avartatādhi manaso retaḥ prathamaṃ yad āsīt ||",
+        "plain_english": "In the beginning, desire arose upon it—which was the first seed of mind (Manas).",
+        "explanation": "Early Vedic hymns treat Manas as the seat of intention, memory, and poetic insight.",
+        "translation_note": "Manas in the Rigveda is not 'brain'. It covers intention, memory, emotion and poetic vision, and is sometimes imagined to travel far. 'Mind' is a convenient but loose translation."
+      },
+      "bridge_to_upanishads": {
+        "intro": "How the idea gets from the earliest hymns to the early Upanishads, step by step. Dates are approximate ranges.",
+        "steps": [
+          {
+            "stage": "Rigveda",
+            "text_layer": "Rigveda 10.58; 10.129.4",
+            "approx_date": "c. 1200–1000 BCE",
+            "what_changed": "Manas can wander away and be called back (a charm to restore a person's mind). In the creation hymn, desire is the first seed of manas.",
+            "anchor_text": "kāmas tad agre sam avartatādhi"
+          },
+          {
+            "stage": "Yajurveda",
+            "text_layer": "Vajasaneyi Samhita 34.1–6 (Shivasankalpa hymn)",
+            "approx_date": "c. 1200–900 BCE",
+            "what_changed": "The mind is described as what travels far when we are awake and returns when we sleep; it is the 'light of lights'. The hymn asks for a mind of good intent.",
+            "anchor_text": null
+          },
+          {
+            "stage": "Early Upanishads",
+            "text_layer": "Brihadaranyaka 1.5.3; Kena 1.2",
+            "approx_date": "c. 700–400 BCE",
+            "what_changed": "Mind, speech and breath are named as the three things a person is made of. Kena then describes the 'mind of the mind': something behind the mind.",
+            "anchor_text": "manaso mano"
+          },
+          {
+            "stage": "Verse Upanishads",
+            "text_layer": "Katha 1.3.3–6; Isha 4",
+            "approx_date": "c. 400 BCE–early centuries CE (debated)",
+            "what_changed": "Mind is a tool: the reins of the chariot, swifter than which is the Self. The mind is managed, not worshipped or destroyed.",
+            "anchor_text": null
+          }
+        ]
+      },
+      "upanishadic_evolution": {
+        "primary_reference": "Katha Upanishad 1.3.3–6 & Isha Upanishad 4",
+        "shift_summary": "The Upanishads analyze Manas not as ultimate consciousness itself, but as an instrument—capable of either scattering attention outward through the senses or focusing inward.",
+        "approx_date": "Katha & Isha: later verse Upanishads (c. 400–200 BCE, debated)",
+        "key_passages": [
+          {
+            "ref": "Katha 1.3.3–6",
+            "gloss": "The chariot image: Self as rider, intellect as driver, mind as reins, senses as horses."
+          },
+          {
+            "ref": "Kena 1.2",
+            "gloss": "The 'ear of the ear, the mind of the mind' points to something behind the mind."
+          }
+        ]
+      },
+      "story_or_dialogue": {
+        "title": "Yama's Chariot Metaphor",
+        "source": "Katha Upanishad 1.3.3–6",
+        "narrative": "When the young seeker Nachiketa asks Yama (the teacher of death) how a human being navigates life without losing direction, Yama offers a crisp psychological map: picture the body as a chariot, the witnessing Self (Atman) as the passenger, discerning intellect (Buddhi) as the driver, the senses as wild horses, and the mind (Manas) as the reins. Without steady reins held by a clear driver, the horses bolt wherever they please.",
+        "story_note": "In the chariot image, the exact place of mind matters: it is neither the rider nor the horses but the means by which the driver steers."
+      },
+      "myths_and_fact_checks": [
+        {
+          "claim": "Vedic and Upanishadic texts view 'mind' and 'consciousness' as the same thing.",
+          "verdict": "False",
+          "explanation": "Texts like the Katha and Kena Upanishads draw a sharp line between Manas (the processing mind that thinks and reacts) and Atman (the awareness that observes the mind)."
+        },
+        {
+          "claim": "Manas is the same as the English 'mind', brain and all.",
+          "verdict": "Partly",
+          "explanation": "Manas handles sensory integration, intention and doubt. Later systems (Samkhya, Yoga) split mental functions further into buddhi (decision), ahamkara (I-sense) and citta; that finer classification is not in the earliest layer."
+        }
+      ],
+      "skeptics_corner": {
+        "question": "Is 'mind' here just psychology, or something mystical?",
+        "answer": "Mostly psychology, and surprisingly practical. The Katha chariot is a model of self-control: senses pull, mind coordinates, intellect decides. The mystical claim comes one step later, when the Upanishads say something behind the mind watches it. That second step is philosophical, not psychological, and the site labels the two separately.",
+        "vagueness_before": "medium",
+        "status_after": "clarified"
+      },
+      "plain_language": {
+        "avoid_saying": "'Higher mind' or 'cosmic mind'.",
+        "say_instead": "'Attention and intention: the part that handles thoughts and impulses.'"
+      },
+      "modern_usage_check": {
+        "common_claim": "The aim is to silence or destroy the mind.",
+        "reality_check": "In the Katha image the mind is reins to be held steadily, not removed. The text is about direction and discipline."
+      },
+      "global_comparative_notes": {
+        "parallel_concepts": "Strikingly similar to Plato's Chariot Allegory in the 'Phaedrus', which also models human psychology as a charioteer guiding unruly horses.",
+        "caution": "These are comparisons of function or question, not evidence of contact or borrowing between traditions."
+      },
+      "scholarly_debates": [
+        "How early manas separated from 'heart/mind' (hṛd) in Vedic thinking.",
+        "How manas relates to later citta in Yoga philosophy."
+      ],
+      "evidence_strength": {
+        "text_reading": "high",
+        "historical_development": "medium",
+        "note": "Texts are clear; the Platonic chariot parallel is structural and no influence is claimed."
+      },
+      "quote_card": "Mind is the reins, not the horses, and not the driver.",
+      "further_reading": [
+        "olivelle_1998",
+        "witzel_2003"
+      ]
+    }
+  ]
+}
