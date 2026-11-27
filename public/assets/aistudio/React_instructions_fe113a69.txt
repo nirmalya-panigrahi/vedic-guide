@@ -1,0 +1,10 @@
+1. DOCUMENTATION & ASSETS: Maintain a clean, descriptive README.md for every build using structured Markdown, shields.io status/tech badges, setup instructions, and a Mermaid architecture diagram. Keep it updated whenever features change. Include a clean SVG favicon in `public/favicon.svg` and link it in `index.html`.
+2. GITHUB PAGES DEPLOYMENT: Configure `.github/workflows/deploy.yml` (YAML) for automated GitHub Pages deployment on push to `main`. Update `vite.config.ts` with the correct `base` path matching the repository name so static assets resolve properly.
+3. MODULAR ARCHITECTURE: Write small, single-responsibility functions, custom React hooks, and reusable UI components. Keep files concise and avoid monolithic components.
+4. COMPREHENSIVE TESTING: Write automated tests using Vitest and React Testing Library covering:
+   - Unit tests for pure utility functions and hooks.
+   - Integration tests for user flows and component interactions.
+   - Happy-path ("Blue Pill") and adversarial/edge-case/invalid-input ("Red Pill") scenarios.
+5. NO UNSOLICITED AI: Do NOT integrate LLMs, Gemini APIs, or AI features into the application logic unless I explicitly ask for them.
+6. FRONTEND SECRET HYGIENE: Remember this is a client-side static app—never hardcode API keys or store private secrets in `VITE_` environment variables. Ensure `.env*` files are listed in `.gitignore` and provide a `.env.example` template instead.
+7. MULTI-SCREEN & RESPONSIVE UI/UX STANDARDS: Build fluid, mobile-first layouts that adapt seamlessly across devices (phones, tablets, and desktops). Ensure touch targets are accessible, grid/flex layouts gracefully scale down, and complex data views provide responsive adaptations (e.g., card stacks on mobile vs. tables/multi-column splits on desktop). Include explicit loading, empty, and error states.

@@ -17,6 +17,8 @@ import { VerseStrip } from '../components/concept/VerseStrip';
 import { ThenNowSlider } from '../components/concept/ThenNowSlider';
 import { MythFactSection } from '../components/concept/MythFactSection';
 import { ShareCardModal } from '../components/concept/ShareCardModal';
+import { useAudioAvailability } from '../hooks/useAudioAvailability';
+import { useScrollProgress } from '../hooks/useScrollProgress';
 
 interface ConceptDetailPageProps {
   conceptId: string;
@@ -30,63 +32,18 @@ export const ConceptDetailPage: React.FC<ConceptDetailPageProps> = ({ conceptId 
     vedicData.concepts[(currentIdx - 1 + vedicData.concepts.length) % vedicData.concepts.length];
   const nextConcept = vedicData.concepts[(currentIdx + 1) % vedicData.concepts.length];
 
-  const [audioAvailable, setAudioAvailable] = useState<boolean>(false);
-  const [audioPlaying, setAudioPlaying] = useState<boolean>(false);
   const [skepticOpen, setSkepticOpen] = useState<boolean>(skepticMode);
   const [shareOpen, setShareOpen] = useState<boolean>(false);
-  const [scrollProgress, setScrollProgress] = useState<number>(0);
+
+  const { audioAvailable, audioPlaying, playAudio: handlePlayAudio } = useAudioAvailability(
+    concept.pronunciation_and_tldr.audio_file,
+  );
+  const scrollProgress = useScrollProgress();
 
   // Sync Skeptic's corner default expansion with Skeptic mode toggle
   useEffect(() => {
     setSkepticOpen(skepticMode);
   }, [skepticMode]);
-
-  // Check if static MP3 exists (never use browser TTS)
-  useEffect(() => {
-    let active = true;
-    const path = `/${concept.pronunciation_and_tldr.audio_file}`;
-    fetch(path, { method: 'HEAD' })
-      .then((res) => {
-        const contentType = res.headers.get('content-type') || '';
-        if (active) {
-          setAudioAvailable(res.ok && contentType.includes('audio'));
-        }
-      })
-      .catch(() => {
-        if (active) setAudioAvailable(false);
-      });
-    return () => {
-      active = false;
-    };
-  }, [concept.pronunciation_and_tldr.audio_file]);
-
-  // Mobile top reading-progress thread
-  useEffect(() => {
-    const onScroll = () => {
-      const doc = document.documentElement;
-      const total = doc.scrollHeight - doc.clientHeight;
-      if (total > 0) {
-        setScrollProgress(Math.min(100, Math.max(0, (window.scrollY / total) * 100)));
-      }
-    };
-    window.addEventListener('scroll', onScroll, { passive: true });
-    return () => window.removeEventListener('scroll', onScroll);
-  }, []);
-
-  const handlePlayAudio = () => {
-    if (!audioAvailable) return;
-    const audio = new Audio(`/${concept.pronunciation_and_tldr.audio_file}`);
-    setAudioPlaying(true);
-    audio.onended = () => setAudioPlaying(false);
-    audio.onerror = () => {
-      setAudioPlaying(false);
-      setAudioAvailable(false);
-    };
-    audio.play().catch(() => {
-      setAudioPlaying(false);
-      setAudioAvailable(false);
-    });
-  };
 
   const titleAccentOnSky = getReadableAccentOnSky(concept.ui.accent_hex);
   const isAtman = concept.id === 'atman';
@@ -254,7 +211,7 @@ export const ConceptDetailPage: React.FC<ConceptDetailPageProps> = ({ conceptId 
               {/* Graphic Visual / Archival Image Placeholder Plate */}
               <div className="lg:col-span-4 space-y-3">
                 <ArchivalPlate
-                  imageSrc={`/images/concepts/${concept.id}.jpg`}
+                  imageSrc={`${import.meta.env.BASE_URL}images/concepts/${concept.id}.png`}
                   alt={`Visual diagram for ${concept.term_iast}`}
                   figureNumber={`Plate ${String(currentIdx + 1).padStart(2, '0')}`}
                   caption={concept.ui.motif}

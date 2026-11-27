@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { ConceptMotif } from './ConceptMotif';
 import { uiCopy } from '../../i18n/uiCopy';
 
@@ -15,8 +15,8 @@ interface ArchivalPlateProps {
 
 /**
  * Editorial graphic plate component.
- * Supports dropping a real image into public/images/... while rendering a crisp
- * procedural geometric SVG plate if no image file is present yet (Zero-Broken-Image Policy).
+ * Displays the user's PNG plate when available with explicit loading & error states,
+ * falling back cleanly to the procedural geometric SVG motif if an image fails to load.
  */
 export const ArchivalPlate: React.FC<ArchivalPlateProps> = ({
   imageSrc,
@@ -29,6 +29,12 @@ export const ArchivalPlate: React.FC<ArchivalPlateProps> = ({
   aspectClass = 'aspect-[16/10]',
 }) => {
   const [imgFailed, setImgFailed] = useState(!imageSrc);
+  const [imgLoaded, setImgLoaded] = useState(false);
+
+  useEffect(() => {
+    setImgFailed(!imageSrc);
+    setImgLoaded(false);
+  }, [imageSrc]);
 
   const frameBorder =
     surface === 'sky'
@@ -46,16 +52,33 @@ export const ArchivalPlate: React.FC<ArchivalPlateProps> = ({
         className={`relative w-full ${aspectClass} border ${frameBorder} overflow-hidden flex items-center justify-center`}
       >
         {imageSrc && !imgFailed ? (
-          <img
-            src={imageSrc}
-            alt={alt}
-            referrerPolicy="no-referrer"
-            onError={() => setImgFailed(true)}
-            className="w-full h-full object-cover"
-          />
+          <>
+            {!imgLoaded && (
+              <div
+                aria-hidden="true"
+                className="absolute inset-0 flex items-center justify-center p-6 opacity-40"
+              >
+                <ConceptMotif
+                  conceptId={conceptId}
+                  accentHex={accentHex}
+                  variant="plate"
+                  className="w-full max-w-[220px] h-full max-h-[150px]"
+                />
+              </div>
+            )}
+            <img
+              src={imageSrc}
+              alt={alt}
+              referrerPolicy="no-referrer"
+              onLoad={() => setImgLoaded(true)}
+              onError={() => setImgFailed(true)}
+              className={`relative z-10 w-full h-full object-cover transition-opacity duration-200 ${
+                imgLoaded ? 'opacity-100' : 'opacity-0'
+              }`}
+            />
+          </>
         ) : (
           <div className="relative w-full h-full flex flex-col justify-between p-5">
-            {/* Graphic architectural grid backdrop */}
             <svg
               className="absolute inset-0 w-full h-full opacity-20 pointer-events-none"
               xmlns="http://www.w3.org/2000/svg"
@@ -99,9 +122,7 @@ export const ArchivalPlate: React.FC<ArchivalPlateProps> = ({
             </div>
 
             <div className={`relative z-10 text-[11px] font-sans-ui ${captionColor}`}>
-              {imageSrc
-                ? `Drop photo at public${imageSrc} to replace geometric plate.`
-                : uiCopy.concept.archivalPlateHint}
+              {uiCopy.concept.archivalPlateHint}
             </div>
           </div>
         )}

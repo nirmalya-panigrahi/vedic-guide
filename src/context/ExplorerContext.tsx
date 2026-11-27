@@ -1,6 +1,25 @@
 import React, { createContext, useCallback, useContext, useEffect, useState } from 'react';
 import { conceptsById } from '../data/vedicData';
 import { uiCopy } from '../i18n/uiCopy';
+import { useReducedMotion } from '../hooks/useReducedMotion';
+
+export function stripBasePath(fullPath: string, baseUrl: string = import.meta.env.BASE_URL): string {
+  const normalizedBase = baseUrl.endsWith('/') ? baseUrl.slice(0, -1) : baseUrl;
+  if (normalizedBase && normalizedBase !== '/' && fullPath.startsWith(normalizedBase)) {
+    const stripped = fullPath.slice(normalizedBase.length);
+    return stripped.startsWith('/') ? stripped : `/${stripped}`;
+  }
+  return fullPath || '/';
+}
+
+export function withBasePath(routePath: string, baseUrl: string = import.meta.env.BASE_URL): string {
+  const normalizedBase = baseUrl.endsWith('/') ? baseUrl.slice(0, -1) : baseUrl;
+  const cleanRoute = routePath.startsWith('/') ? routePath : `/${routePath}`;
+  if (normalizedBase && normalizedBase !== '/') {
+    return `${normalizedBase}${cleanRoute}`;
+  }
+  return cleanRoute;
+}
 
 interface ExplorerContextValue {
   pathname: string;
@@ -22,7 +41,7 @@ const ExplorerContext = createContext<ExplorerContextValue | null>(null);
 export function ExplorerProvider({ children }: { children: React.ReactNode }) {
   const [pathname, setPathname] = useState<string>(() => {
     if (typeof window !== 'undefined') {
-      return window.location.pathname || '/';
+      return stripBasePath(window.location.pathname || '/');
     }
     return '/';
   });
@@ -32,20 +51,11 @@ export function ExplorerProvider({ children }: { children: React.ReactNode }) {
   const [hasActivatedSkepticOnce, setHasActivatedSkepticOnce] = useState(false);
   const [visitedConcepts, setVisitedConcepts] = useState<Set<string>>(() => new Set());
   const [searchOpen, setSearchOpen] = useState(false);
-  const [reducedMotion, setReducedMotion] = useState(false);
-
-  useEffect(() => {
-    if (typeof window === 'undefined' || !window.matchMedia) return;
-    const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
-    setReducedMotion(mq.matches);
-    const handler = (e: MediaQueryListEvent) => setReducedMotion(e.matches);
-    mq.addEventListener('change', handler);
-    return () => mq.removeEventListener('change', handler);
-  }, []);
+  const reducedMotion = useReducedMotion();
 
   useEffect(() => {
     const onPopState = () => {
-      setPathname(window.location.pathname || '/');
+      setPathname(stripBasePath(window.location.pathname || '/'));
     };
     window.addEventListener('popstate', onPopState);
     return () => window.removeEventListener('popstate', onPopState);
@@ -118,13 +128,14 @@ export function ExplorerProvider({ children }: { children: React.ReactNode }) {
 
   const navigate = useCallback(
     (to: string) => {
-      if (to === pathname) {
-        window.scrollTo({ top: 0, behavior: reducedMotion ? 'auto' : 'smooth' });
+      const cleanTo = stripBasePath(to);
+      if (cleanTo === pathname) {
+        window.scrollTo?.({ top: 0, behavior: reducedMotion ? 'auto' : 'smooth' });
         return;
       }
-      window.history.pushState({}, '', to);
-      setPathname(to);
-      window.scrollTo({ top: 0, behavior: 'auto' });
+      window.history.pushState({}, '', withBasePath(cleanTo));
+      setPathname(cleanTo);
+      window.scrollTo?.({ top: 0, behavior: 'auto' });
     },
     [pathname, reducedMotion],
   );

@@ -158,7 +158,7 @@ export const HomePage: React.FC = () => {
             {/* Graphic Archival Plate Placeholder beside Hero */}
             <div className="lg:col-span-4">
               <ArchivalPlate
-                imageSrc={`/images/concepts/${active.id}.jpg`}
+                imageSrc={`${import.meta.env.BASE_URL}images/concepts/${active.id}.png`}
                 alt={`Geometric motif diagram for ${active.term_iast}`}
                 figureNumber={`Fig. ${String(heroIndex + 1).padStart(2, '0')}`}
                 caption={active.ui.motif}
